@@ -1,0 +1,31 @@
+{
+  "name": "kportfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal portfolio of Kopila Devkota, AI/ML engineer.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-serif-4": "^5.2.0",
+    "@fontsource/ibm-plex-sans": "^5.2.0",
+    "lucide-react": "^0.540.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
