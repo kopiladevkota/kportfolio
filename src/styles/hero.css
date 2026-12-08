@@ -1,130 +1,297 @@
-/* ── Hero: name, standfirst, portrait and Figure 1 on Prussian navy ── */
+/* ── Hero ─────────────────────────────────────────────── */
 
 .hero {
-  background: var(--ink);
-  color: var(--on-ink);
   position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: calc(var(--header-h) + 2rem);
+  padding-bottom: 2rem;
   overflow: hidden;
+  isolation: isolate;
 }
 
-/* A faint measurement grid, like graph paper under a plotted figure. */
-.hero::before {
-  content: '';
+.network {
   position: absolute;
   inset: 0;
-  background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--on-ink) 5%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--on-ink) 5%, transparent) 1px, transparent 1px);
-  background-size: 4rem 4rem;
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 55%, #000 100%);
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 55%, #000 100%);
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+.hero__glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   pointer-events: none;
+  background:
+    radial-gradient(600px 400px at 78% 40%, rgba(242, 184, 75, 0.12), transparent 70%),
+    radial-gradient(700px 500px at 15% 70%, rgba(45, 212, 191, 0.1), transparent 70%),
+    linear-gradient(180deg, transparent 70%, var(--bg));
 }
 
 .hero__inner {
-  position: relative;
-  max-width: calc(var(--max) + 2 * var(--gutter));
-  margin-inline: auto;
-  padding: clamp(3.5rem, 9vh, 6.5rem) var(--gutter) var(--space-7);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(13rem, 19rem);
-  column-gap: clamp(2rem, 6vw, 6rem);
-  row-gap: clamp(3rem, 8vh, 5rem);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.hero__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  animation: rise 800ms var(--ease) both;
+}
+
+.hero__kicker::after {
+  content: '';
+  width: 3rem;
+  height: 1px;
+  background: var(--gold);
 }
 
 .hero__name {
-  color: var(--on-ink);
+  margin-top: 1.25rem;
+  font-family: var(--font-display);
   font-size: var(--step-5);
-  font-weight: 420;
+  font-weight: 500;
   line-height: 0.98;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.025em;
   font-variation-settings: 'opsz' 60;
-  animation: rise 900ms var(--ease) both;
+  animation: rise 900ms 80ms var(--ease) both;
 }
 
-.hero__role {
-  margin-top: var(--space-5);
-  font-family: var(--font-sans);
-  font-size: var(--step-0);
-  color: var(--accent-on-ink);
-  animation: rise 900ms 120ms var(--ease) both;
+.hero__name em {
+  display: inline-block;
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(100deg, #f7d58a, var(--gold) 45%, #e08e2b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.08em;
+}
+
+.typer {
+  margin-top: 1.1rem;
+  min-height: 2rem;
+  font-family: var(--font-mono);
+  font-size: clamp(1.05rem, 2.2vw, 1.4rem);
+  font-weight: 500;
+  color: var(--teal);
+  animation: rise 900ms 160ms var(--ease) both;
+}
+
+.typer__prompt {
+  color: var(--gold);
+}
+
+.typer__caret {
+  display: inline-block;
+  width: 0.55em;
+  height: 1.1em;
+  margin-left: 0.15em;
+  vertical-align: -0.18em;
+  background: var(--teal);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
 }
 
 .hero__standfirst {
-  margin-top: var(--space-4);
+  margin-top: 1.1rem;
   max-width: 36rem;
   font-size: var(--step-1);
-  line-height: 1.5;
-  color: color-mix(in srgb, var(--on-ink) 88%, transparent);
-  animation: rise 900ms 200ms var(--ease) both;
+  line-height: 1.55;
+  color: var(--text-2);
+  animation: rise 900ms 240ms var(--ease) both;
 }
 
 .hero__actions {
-  margin-top: var(--space-6);
+  margin-top: 2rem;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3);
-  animation: rise 900ms 280ms var(--ease) both;
+  gap: 0.75rem;
+  animation: rise 900ms 320ms var(--ease) both;
 }
 
-.button--light {
-  background: var(--on-ink);
-  color: var(--ink);
+.hero__socials {
+  margin-top: 1.75rem;
+  display: flex;
+  gap: 0.6rem;
+  animation: rise 900ms 400ms var(--ease) both;
 }
 
-.button--light:hover {
-  background: #fff;
-  color: var(--ink);
+.hero__socials a {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: var(--text-2);
+  background: rgba(7, 11, 22, 0.5);
+  transition: color 160ms, border-color 160ms, transform 160ms;
 }
 
-.button--ghost {
-  background: transparent;
-  color: var(--on-ink);
-  border-color: color-mix(in srgb, var(--on-ink) 35%, transparent);
+.hero__socials a:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+  transform: translateY(-2px);
 }
 
-.button--ghost:hover {
-  color: var(--on-ink);
-  border-color: var(--on-ink);
-}
-
-.hero__portrait {
+/* Portrait inside an orbit, with real-number badges around it. */
+.hero__visual {
   position: relative;
-  justify-self: end;
-  width: 100%;
-  max-width: 19rem;
-  animation: rise 1000ms 150ms var(--ease) both;
+  justify-self: center;
+  width: min(100%, 27rem);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  animation: rise 1000ms 200ms var(--ease) both;
 }
 
-/* Mounted like a photographic plate: an offset hairline frame. */
-.hero__portrait::after {
-  content: '';
+.orbit {
   position: absolute;
-  inset: -0.75rem 0.75rem 0.75rem -0.75rem;
-  border: 1px solid color-mix(in srgb, var(--on-ink) 35%, transparent);
-  pointer-events: none;
+  inset: 0;
+  animation: spin 60s linear infinite;
 }
 
-.hero__portrait img {
-  position: relative;
-  z-index: 1;
+.orbit__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(242, 184, 75, 0.45);
+}
+
+.orbit__ring--dashed {
+  inset: 7%;
+  border: 1px dashed rgba(45, 212, 191, 0.35);
+}
+
+.orbit__dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 18px rgba(242, 184, 75, 0.8);
+}
+
+.orbit__dot--a {
+  top: -6px;
+  left: calc(50% - 6px);
+}
+
+.orbit__dot--b {
+  top: calc(50% - 6px);
+  left: -6px;
+  background: var(--teal);
+  box-shadow: 0 0 18px rgba(45, 212, 191, 0.8);
+}
+
+.orbit__dot--c {
+  bottom: 12%;
+  right: 4%;
+  width: 9px;
+  height: 9px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.portrait {
+  width: 72%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(242, 184, 75, 0.6);
+  box-shadow: 0 0 0 10px rgba(242, 184, 75, 0.06), 0 30px 80px -20px rgba(0, 0, 0, 0.8);
+}
+
+.portrait img {
   width: 100%;
-  aspect-ratio: 368 / 460;
+  height: 100%;
   object-fit: cover;
-  border-radius: var(--radius);
-  filter: saturate(0.92);
+  object-position: 50% 18%;
 }
 
-.figure--hero {
-  grid-column: 1 / -1;
-  margin: 0;
+.hero__badges .badge {
+  position: absolute;
+  display: grid;
+  min-width: 8.5rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(15, 24, 45, 0.88);
+  border: 1px solid var(--line-strong);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--shadow);
+  animation: float 6s ease-in-out infinite;
 }
 
+.badge strong {
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  line-height: 1.1;
+  color: var(--gold);
+}
+
+.badge .badge__label {
+  font-size: 0.72rem;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.badge--0 {
+  top: 6%;
+  left: -6%;
+}
+
+.badge--1 {
+  top: 14%;
+  right: -8%;
+  animation-delay: -1.5s;
+}
+
+.badge--2 {
+  bottom: 14%;
+  left: -10%;
+  animation-delay: -3s;
+}
+
+.badge--2 strong,
+.badge--1 strong {
+  color: var(--teal);
+}
+
+.badge--3 {
+  bottom: 4%;
+  right: -2%;
+  animation-delay: -4.5s;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Starts at 0.01, not 0: Chrome skips fully transparent text when it picks
+   the largest contentful paint, which would push the metric to the typewriter. */
 @keyframes rise {
   from {
-    opacity: 0;
-    transform: translateY(0.6rem);
+    opacity: 0.01;
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -132,206 +299,108 @@
   }
 }
 
-/* ── Figure 1: stages as points on a fitted curve ── */
-
-.workflow {
-  counter-increment: figure;
+/* Quick links strip */
+.hero__quick {
+  margin-top: clamp(2.5rem, 6vh, 4rem);
 }
 
-.workflow__plot {
-  position: relative;
-  padding-top: 0;
-}
-
-.workflow__curve {
-  display: block;
-  width: 100%;
-  height: 80px;
-  overflow: visible;
-}
-
-.workflow__axis {
-  stroke: color-mix(in srgb, var(--on-ink) 22%, transparent);
-  stroke-width: 1;
-  vector-effect: non-scaling-stroke;
-}
-
-.workflow__path {
-  fill: none;
-  stroke: var(--accent-on-ink);
-  stroke-width: 1.5;
-  vector-effect: non-scaling-stroke;
-}
-
-/* The curve is revealed left to right once, like a pen plotting it. */
-.workflow__curve {
-  clip-path: inset(0 100% 0 0);
-  animation: plot 1600ms 450ms var(--ease) forwards;
-}
-
-@keyframes plot {
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-.workflow__stages {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  margin-top: -80px;
-}
-
-.workflow__stage {
-  position: relative;
-  text-align: center;
-  padding-top: calc(var(--y) - 7px);
-  opacity: 0;
-  animation: rise 700ms calc(600ms + var(--i) * 160ms) var(--ease) forwards;
-}
-
-.workflow__link {
+.hero__quick ul {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(15, 24, 45, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  width: fit-content;
+  margin-inline: auto;
+  padding: 0.35rem;
+}
+
+.hero__quick a {
+  display: flex;
   align-items: center;
-  gap: 0.2rem;
-  color: var(--on-ink);
-  text-decoration: none;
-  padding-bottom: var(--space-2);
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-2);
 }
 
-.workflow__link:hover {
-  color: var(--on-ink);
+.hero__quick a:hover {
+  background: var(--gold-soft);
+  color: var(--gold);
 }
 
-.workflow__point {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--ink);
-  border: 1.5px solid var(--accent-on-ink);
-  box-shadow: 0 0 0 4px var(--ink);
-  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+.hero__quick svg {
+  width: 1.05rem;
+  height: 1.05rem;
 }
 
-.workflow__name {
-  margin-top: calc(80px - var(--y) + var(--space-3));
-  font-size: var(--step-1);
-  font-style: italic;
-  font-weight: 450;
-  line-height: 1.2;
-}
-
-.workflow__detail {
-  font-family: var(--font-sans);
-  font-size: var(--step--2);
-  line-height: 1.4;
-  color: var(--on-ink-muted);
-  max-width: 13rem;
-}
-
-.workflow__project {
-  margin-top: var(--space-2);
-  font-family: var(--font-sans);
-  font-size: var(--step--2);
-  color: var(--accent-on-ink);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--accent-on-ink) 40%, transparent);
-  text-underline-offset: 0.2em;
-}
-
-.workflow__link:hover .workflow__point,
-.workflow__link:focus-visible .workflow__point {
-  background: var(--accent-on-ink);
-  transform: scale(1.15);
-}
-
-.workflow__link:hover .workflow__project,
-.workflow__link:focus-visible .workflow__project {
-  text-decoration-color: currentColor;
-}
-
-.workflow__link:focus-visible {
-  outline-color: var(--accent-on-ink);
-}
-
-.figure__caption.figure__caption--on-ink {
-  margin-top: var(--space-5);
-  padding-top: var(--space-3);
-  border-top: 1px solid color-mix(in srgb, var(--on-ink) 14%, transparent);
-  color: var(--on-ink-muted);
-}
-
-.figure__caption--on-ink .figure__label::before {
-  color: var(--on-ink);
-}
-
-/* Tablet: portrait beside the text gets narrow, so stack it. */
-@media (max-width: 52rem) {
+@media (max-width: 60rem) {
   .hero__inner {
     grid-template-columns: minmax(0, 1fr);
-    align-items: start;
   }
 
-  .hero__portrait {
+  .hero__visual {
     grid-row: 1;
-    justify-self: start;
-    max-width: 11rem;
+    width: min(76vw, 22rem);
   }
 
-  .hero__portrait::after {
-    inset: -0.5rem 0.5rem 0.5rem -0.5rem;
+  .badge {
+    min-width: 7rem !important;
   }
 }
 
-/* Phones: Figure 1 becomes a vertical list on a single rule. */
 @media (max-width: 40rem) {
-  .workflow__curve {
-    display: none;
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--header-h) + 1rem);
   }
 
-  .workflow__stages {
-    margin-top: 0;
-    grid-template-columns: minmax(0, 1fr);
-    border-left: 1px solid color-mix(in srgb, var(--accent-on-ink) 55%, transparent);
-    margin-left: 7px;
+  .hero__visual {
+    width: min(72vw, 17rem);
   }
 
-  .workflow__stage {
-    text-align: left;
-    padding-top: 0;
+  .badge {
+    padding: 0.45rem 0.6rem !important;
+    min-width: 0 !important;
   }
 
-  .workflow__link {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    column-gap: var(--space-4);
-    align-items: baseline;
-    padding: var(--space-3) 0;
-    margin-left: -8px;
+  .badge strong {
+    font-size: 1.05rem;
   }
 
-  .workflow__point {
-    grid-row: 1 / span 3;
-    align-self: start;
-    margin-top: 0.45rem;
-    width: 15px;
-    height: 15px;
-    box-shadow: 0 0 0 3px var(--ink);
+  .badge .badge__label {
+    font-size: 0.64rem;
+    max-width: 7.5rem;
   }
 
-  .workflow__name {
-    margin-top: 0;
-    grid-column: 2;
+  .badge--0 {
+    left: -14%;
   }
 
-  .workflow__detail,
-  .workflow__project {
-    grid-column: 2;
-    max-width: none;
+  .badge--1 {
+    right: -16%;
   }
 
-  .workflow__project {
-    margin-top: 0.1rem;
+  .badge--2 {
+    left: -16%;
+  }
+
+  .badge--3 {
+    right: -12%;
+  }
+
+  .hero__quick ul {
+    border-radius: var(--radius);
+  }
+
+  .hero__quick a {
+    padding: 0.5rem 0.7rem;
   }
 }

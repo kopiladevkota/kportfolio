@@ -5,7 +5,8 @@
  *
  *  • Reorder sections by moving lines in `sections`.
  *  • Hide a section by setting `enabled: false` (its content file stays untouched).
- *  • Rename a section or its menu label with `title` / `navLabel`.
+ *  • Rename a section with `title`, its small label with `kicker`,
+ *    or its menu entry with `navLabel` (remove navLabel to keep it out of the menu).
  *  • Content lives in src/content/*.ts, one file per section.
  *
  *  See README.md ("Updating the site") for step-by-step examples.
@@ -14,22 +15,23 @@
 export type SectionId =
   | 'about'
   | 'projects'
-  | 'moreProjects'
+  | 'dataStories'
+  | 'skills'
   | 'experience'
   | 'education'
-  | 'skills'
-  | 'research'
   | 'certifications'
-  | 'highlights'
-  | 'writing'
+  | 'blog'
+  | 'research'
   | 'contact';
 
 export interface SectionConfig {
   id: SectionId;
   enabled: boolean;
+  /** Small label above the heading. */
+  kicker?: string;
   /** Heading shown on the page. */
   title: string;
-  /** Short line under the heading. Leave empty for none. */
+  /** Short line under the heading. */
   intro?: string;
   /** Label in the top menu. Omit to keep the section out of the menu. */
   navLabel?: string;
@@ -39,12 +41,14 @@ export const site = {
   /** Public address of the deployed site, no trailing slash. Used for SEO tags, sitemap and social cards. */
   url: 'https://kopiladevkota.pages.dev',
   name: 'Kopila Devkota',
-  title: 'Kopila Devkota, AI/ML engineer',
+  title: 'Kopila Devkota | Data Scientist, Data Analyst & AI/ML Engineer',
   description:
-    'Kopila Devkota is an AI/ML engineer in Kathmandu building retrieval-augmented assistants, agentic workflows and explainable AutoML pipelines.',
+    'Kopila Devkota is a data scientist, data analyst, statistical programmer and AI/ML engineer in Kathmandu, Nepal: machine-learning pipelines, retrieval-augmented AI, interactive analytics and writing on AI engineering.',
   locale: 'en',
   /** Source code of this site, linked in the footer. */
   sourceRepo: 'https://github.com/kopiladevkota/kportfolio',
+  /** Medium profile; the blog section links here and the live feed reads it. */
+  medium: 'https://medium.com/@kopiladevkota7',
   /** Show the phone number in the contact section. Off by default for privacy. */
   showPhone: false,
 };
@@ -53,67 +57,72 @@ export const sections: SectionConfig[] = [
   {
     id: 'about',
     enabled: true,
-    title: 'About',
+    kicker: 'About',
+    title: 'Data in, decisions out',
     navLabel: 'About',
   },
   {
     id: 'projects',
     enabled: true,
-    title: 'Selected work',
-    intro: 'Six projects, each with the problem it addresses, how it is built, and the code.',
-    navLabel: 'Work',
+    kicker: 'Portfolio',
+    title: 'Projects',
+    intro: 'Machine learning, retrieval-augmented AI, analytics and back-end work. Open any card for the full case study.',
+    navLabel: 'Projects',
   },
   {
-    id: 'moreProjects',
+    id: 'dataStories',
     enabled: true,
-    title: 'Also built',
-    intro: 'Smaller back-end, front-end and tooling projects.',
+    kicker: 'Interactive analysis',
+    title: 'Data stories',
+    intro: 'Live charts built from the data in my own projects. Hover, switch metrics and try the models.',
+    navLabel: 'Data stories',
+  },
+  {
+    id: 'skills',
+    enabled: true,
+    kicker: 'Toolkit',
+    title: 'Skills and activity',
+    intro: 'What I use, where it shows up in my code, and how often I ship.',
+    navLabel: 'Skills',
   },
   {
     id: 'experience',
     enabled: true,
+    kicker: 'Career',
     title: 'Experience',
     navLabel: 'Experience',
   },
   {
     id: 'education',
     enabled: true,
+    kicker: 'Learning',
     title: 'Education',
-  },
-  {
-    id: 'skills',
-    enabled: true,
-    title: 'Skills',
-    intro: 'Tools I have used in shipped code. Each group points to where you can see it.',
-    navLabel: 'Skills',
-  },
-  {
-    id: 'research',
-    enabled: true,
-    title: 'Research interests',
-    intro: 'Questions that keep coming up in my projects and writing.',
   },
   {
     id: 'certifications',
     enabled: true,
+    kicker: 'Credentials',
     title: 'Certifications',
   },
   {
-    id: 'highlights',
+    id: 'blog',
     enabled: true,
-    title: 'Highlights',
+    kicker: 'Writing',
+    title: 'From my blog',
+    intro: 'Articles on AI agents, AI engineering and search in the age of AI answers, published on Medium.',
+    navLabel: 'Blog',
   },
   {
-    id: 'writing',
+    id: 'research',
     enabled: true,
-    title: 'Writing',
-    intro: 'Notes on building AI systems, published on Medium.',
-    navLabel: 'Writing',
+    kicker: 'Curiosity',
+    title: 'Research interests',
   },
   {
     id: 'contact',
     enabled: true,
-    title: 'Contact',
+    kicker: 'Contact',
+    title: 'Let’s work with data together',
     navLabel: 'Contact',
   },
 ];

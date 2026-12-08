@@ -1,0 +1,1122 @@
+{
+ "films": 4806,
+ "dims": 5000,
+ "demo": [
+  {
+   "title": "Inception",
+   "year": "2010",
+   "recs": [
+    {
+     "title": "12 Rounds",
+     "year": "2009",
+     "score": 0.304
+    },
+    {
+     "title": "RED",
+     "year": "2010",
+     "score": 0.282
+    },
+    {
+     "title": "Abduction",
+     "year": "2011",
+     "score": 0.28
+    },
+    {
+     "title": "Krrish",
+     "year": "2006",
+     "score": 0.275
+    },
+    {
+     "title": "The Animal",
+     "year": "2001",
+     "score": 0.275
+    }
+   ]
+  },
+  {
+   "title": "The Dark Knight",
+   "year": "2008",
+   "recs": [
+    {
+     "title": "The Dark Knight Rises",
+     "year": "2012",
+     "score": 0.423
+    },
+    {
+     "title": "Batman Begins",
+     "year": "2005",
+     "score": 0.402
+    },
+    {
+     "title": "Batman Returns",
+     "year": "1992",
+     "score": 0.331
+    },
+    {
+     "title": "Batman Forever",
+     "year": "1995",
+     "score": 0.294
+    },
+    {
+     "title": "Batman",
+     "year": "1966",
+     "score": 0.277
+    }
+   ]
+  },
+  {
+   "title": "Avatar",
+   "year": "2009",
+   "recs": [
+    {
+     "title": "Aliens vs Predator: Requiem",
+     "year": "2007",
+     "score": 0.287
+    },
+    {
+     "title": "Aliens",
+     "year": "1986",
+     "score": 0.269
+    },
+    {
+     "title": "Falcon Rising",
+     "year": "2014",
+     "score": 0.261
+    },
+    {
+     "title": "Independence Day",
+     "year": "1996",
+     "score": 0.256
+    },
+    {
+     "title": "Titan A.E.",
+     "year": "2000",
+     "score": 0.25
+    }
+   ]
+  },
+  {
+   "title": "The Avengers",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "Iron Man 3",
+     "year": "2013",
+     "score": 0.318
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "year": "2015",
+     "score": 0.318
+    },
+    {
+     "title": "Captain America: Civil War",
+     "year": "2016",
+     "score": 0.308
+    },
+    {
+     "title": "Captain America: The First Avenger",
+     "year": "2011",
+     "score": 0.287
+    },
+    {
+     "title": "Iron Man",
+     "year": "2008",
+     "score": 0.271
+    }
+   ]
+  },
+  {
+   "title": "Deadpool",
+   "year": "2016",
+   "recs": [
+    {
+     "title": "Ant-Man",
+     "year": "2015",
+     "score": 0.354
+    },
+    {
+     "title": "Iron Man 2",
+     "year": "2010",
+     "score": 0.333
+    },
+    {
+     "title": "MacGruber",
+     "year": "2010",
+     "score": 0.308
+    },
+    {
+     "title": "The Animal",
+     "year": "2001",
+     "score": 0.304
+    },
+    {
+     "title": "The Amazing Spider-Man",
+     "year": "2012",
+     "score": 0.297
+    }
+   ]
+  },
+  {
+   "title": "Interstellar",
+   "year": "2014",
+   "recs": [
+    {
+     "title": "Guardians of the Galaxy",
+     "year": "2014",
+     "score": 0.25
+    },
+    {
+     "title": "Silent Running",
+     "year": "1972",
+     "score": 0.245
+    },
+    {
+     "title": "Space Cowboys",
+     "year": "2000",
+     "score": 0.223
+    },
+    {
+     "title": "Apollo 13",
+     "year": "1995",
+     "score": 0.218
+    },
+    {
+     "title": "The Martian",
+     "year": "2015",
+     "score": 0.216
+    }
+   ]
+  },
+  {
+   "title": "Django Unchained",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "The Legend of the Lone Ranger",
+     "year": "1981",
+     "score": 0.244
+    },
+    {
+     "title": "Rockaway",
+     "year": "2007",
+     "score": 0.217
+    },
+    {
+     "title": "World Trade Center",
+     "year": "2006",
+     "score": 0.215
+    },
+    {
+     "title": "In the Name of the King: A Dungeon Siege Tale",
+     "year": "2007",
+     "score": 0.212
+    },
+    {
+     "title": "One for the Money",
+     "year": "2012",
+     "score": 0.208
+    }
+   ]
+  },
+  {
+   "title": "Guardians of the Galaxy",
+   "year": "2014",
+   "recs": [
+    {
+     "title": "Space Battleship Yamato",
+     "year": "2010",
+     "score": 0.303
+    },
+    {
+     "title": "Lost in Space",
+     "year": "1998",
+     "score": 0.302
+    },
+    {
+     "title": "Silver Medalist",
+     "year": "2009",
+     "score": 0.28
+    },
+    {
+     "title": "Blackthorn",
+     "year": "2011",
+     "score": 0.28
+    },
+    {
+     "title": "Ender's Game",
+     "year": "2013",
+     "score": 0.277
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "The Hunger Games: Catching Fire",
+     "year": "2013",
+     "score": 0.359
+    },
+    {
+     "title": "The Hunger Games: Mockingjay - Part 2",
+     "year": "2015",
+     "score": 0.297
+    },
+    {
+     "title": "The Hunger Games: Mockingjay - Part 1",
+     "year": "2014",
+     "score": 0.296
+    },
+    {
+     "title": "Indie Game: The Movie",
+     "year": "2012",
+     "score": 0.263
+    },
+    {
+     "title": "The Indian in the Cupboard",
+     "year": "1995",
+     "score": 0.203
+    }
+   ]
+  },
+  {
+   "title": "Mad Max: Fury Road",
+   "year": "2015",
+   "recs": [
+    {
+     "title": "Mad Max",
+     "year": "1979",
+     "score": 0.329
+    },
+    {
+     "title": "The Book of Eli",
+     "year": "2010",
+     "score": 0.323
+    },
+    {
+     "title": "Kites",
+     "year": "2010",
+     "score": 0.314
+    },
+    {
+     "title": "Alien Zone",
+     "year": "1978",
+     "score": 0.283
+    },
+    {
+     "title": "Children of Men",
+     "year": "2006",
+     "score": 0.275
+    }
+   ]
+  },
+  {
+   "title": "Fight Club",
+   "year": "1999",
+   "recs": [
+    {
+     "title": "This Is Martin Bonner",
+     "year": "2013",
+     "score": 0.244
+    },
+    {
+     "title": "Fight Valley",
+     "year": "2016",
+     "score": 0.2
+    },
+    {
+     "title": "Paint Your Wagon",
+     "year": "1969",
+     "score": 0.197
+    },
+    {
+     "title": "Rudderless",
+     "year": "2014",
+     "score": 0.179
+    },
+    {
+     "title": "Northfork",
+     "year": "2003",
+     "score": 0.172
+    }
+   ]
+  },
+  {
+   "title": "The Dark Knight Rises",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "The Dark Knight",
+     "year": "2008",
+     "score": 0.423
+    },
+    {
+     "title": "Batman Returns",
+     "year": "1992",
+     "score": 0.325
+    },
+    {
+     "title": "Batman",
+     "year": "1966",
+     "score": 0.32
+    },
+    {
+     "title": "Batman Forever",
+     "year": "1995",
+     "score": 0.318
+    },
+    {
+     "title": "Batman Begins",
+     "year": "2005",
+     "score": 0.318
+    }
+   ]
+  },
+  {
+   "title": "The Matrix",
+   "year": "1999",
+   "recs": [
+    {
+     "title": "The Matrix Revolutions",
+     "year": "2003",
+     "score": 0.444
+    },
+    {
+     "title": "The Matrix Reloaded",
+     "year": "2003",
+     "score": 0.283
+    },
+    {
+     "title": "Hackers",
+     "year": "1995",
+     "score": 0.262
+    },
+    {
+     "title": "The Thirteenth Floor",
+     "year": "1999",
+     "score": 0.212
+    },
+    {
+     "title": "WarGames",
+     "year": "1983",
+     "score": 0.211
+    }
+   ]
+  },
+  {
+   "title": "Iron Man 3",
+   "year": "2013",
+   "recs": [
+    {
+     "title": "Iron Man",
+     "year": "2008",
+     "score": 0.437
+    },
+    {
+     "title": "Iron Man 2",
+     "year": "2010",
+     "score": 0.427
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "year": "2015",
+     "score": 0.355
+    },
+    {
+     "title": "Captain America: Civil War",
+     "year": "2016",
+     "score": 0.341
+    },
+    {
+     "title": "X-Men",
+     "year": "2000",
+     "score": 0.334
+    }
+   ]
+  },
+  {
+   "title": "Iron Man",
+   "year": "2008",
+   "recs": [
+    {
+     "title": "Iron Man 3",
+     "year": "2013",
+     "score": 0.437
+    },
+    {
+     "title": "Iron Man 2",
+     "year": "2010",
+     "score": 0.404
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "year": "2015",
+     "score": 0.336
+    },
+    {
+     "title": "The Avengers",
+     "year": "2012",
+     "score": 0.271
+    },
+    {
+     "title": "Captain America: Civil War",
+     "year": "2016",
+     "score": 0.264
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": "2001",
+   "recs": [
+    {
+     "title": "The Hobbit: An Unexpected Journey",
+     "year": "2012",
+     "score": 0.466
+    },
+    {
+     "title": "The Lord of the Rings: The Two Towers",
+     "year": "2002",
+     "score": 0.425
+    },
+    {
+     "title": "The Hobbit: The Battle of the Five Armies",
+     "year": "2014",
+     "score": 0.353
+    },
+    {
+     "title": "The Hobbit: The Desolation of Smaug",
+     "year": "2013",
+     "score": 0.348
+    },
+    {
+     "title": "The Lord of the Rings: The Return of the King",
+     "year": "2003",
+     "score": 0.298
+    }
+   ]
+  },
+  {
+   "title": "Jurassic World",
+   "year": "2015",
+   "recs": [
+    {
+     "title": "Jurassic Park",
+     "year": "1993",
+     "score": 0.498
+    },
+    {
+     "title": "The Lost World: Jurassic Park",
+     "year": "1997",
+     "score": 0.421
+    },
+    {
+     "title": "Walking With Dinosaurs",
+     "year": "2013",
+     "score": 0.292
+    },
+    {
+     "title": "Jurassic Park III",
+     "year": "2001",
+     "score": 0.241
+    },
+    {
+     "title": "Terminator Genisys",
+     "year": "2015",
+     "score": 0.241
+    }
+   ]
+  },
+  {
+   "title": "Pulp Fiction",
+   "year": "1994",
+   "recs": [
+    {
+     "title": "Easy Money",
+     "year": "2010",
+     "score": 0.333
+    },
+    {
+     "title": "The Usual Suspects",
+     "year": "1995",
+     "score": 0.267
+    },
+    {
+     "title": "The Hurricane",
+     "year": "1999",
+     "score": 0.261
+    },
+    {
+     "title": "The Man",
+     "year": "2005",
+     "score": 0.248
+    },
+    {
+     "title": "Ali",
+     "year": "2001",
+     "score": 0.246
+    }
+   ]
+  },
+  {
+   "title": "The Hobbit: An Unexpected Journey",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "The Hobbit: The Desolation of Smaug",
+     "year": "2013",
+     "score": 0.504
+    },
+    {
+     "title": "The Hobbit: The Battle of the Five Armies",
+     "year": "2014",
+     "score": 0.474
+    },
+    {
+     "title": "The Lord of the Rings: The Fellowship of the Ring",
+     "year": "2001",
+     "score": 0.466
+    },
+    {
+     "title": "The Lord of the Rings: The Two Towers",
+     "year": "2002",
+     "score": 0.381
+    },
+    {
+     "title": "The Lord of the Rings: The Return of the King",
+     "year": "2003",
+     "score": 0.3
+    }
+   ]
+  },
+  {
+   "title": "The Shawshank Redemption",
+   "year": "1994",
+   "recs": [
+    {
+     "title": "Prison",
+     "year": "1988",
+     "score": 0.439
+    },
+    {
+     "title": "Penitentiary",
+     "year": "1979",
+     "score": 0.429
+    },
+    {
+     "title": "Buffalo '66",
+     "year": "1998",
+     "score": 0.428
+    },
+    {
+     "title": "The Truman Show",
+     "year": "1998",
+     "score": 0.415
+    },
+    {
+     "title": "Flying By",
+     "year": "2009",
+     "score": 0.413
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Return of the King",
+   "year": "2003",
+   "recs": [
+    {
+     "title": "The Lord of the Rings: The Two Towers",
+     "year": "2002",
+     "score": 0.451
+    },
+    {
+     "title": "The Hobbit: The Battle of the Five Armies",
+     "year": "2014",
+     "score": 0.353
+    },
+    {
+     "title": "The Hobbit: An Unexpected Journey",
+     "year": "2012",
+     "score": 0.3
+    },
+    {
+     "title": "The Lord of the Rings: The Fellowship of the Ring",
+     "year": "2001",
+     "score": 0.298
+    },
+    {
+     "title": "The Hobbit: The Desolation of Smaug",
+     "year": "2013",
+     "score": 0.265
+    }
+   ]
+  },
+  {
+   "title": "Forrest Gump",
+   "year": "1994",
+   "recs": [
+    {
+     "title": "Juliet and Alfa Romeo",
+     "year": "2015",
+     "score": 0.416
+    },
+    {
+     "title": "What's Eating Gilbert Grape",
+     "year": "1993",
+     "score": 0.407
+    },
+    {
+     "title": "The Legend of Hercules",
+     "year": "2014",
+     "score": 0.396
+    },
+    {
+     "title": "At First Sight",
+     "year": "1999",
+     "score": 0.375
+    },
+    {
+     "title": "Cyrus",
+     "year": "2010",
+     "score": 0.374
+    }
+   ]
+  },
+  {
+   "title": "Skyfall",
+   "year": "2012",
+   "recs": [
+    {
+     "title": "Spectre",
+     "year": "2015",
+     "score": 0.331
+    },
+    {
+     "title": "Never Say Never Again",
+     "year": "1983",
+     "score": 0.329
+    },
+    {
+     "title": "Octopussy",
+     "year": "1983",
+     "score": 0.316
+    },
+    {
+     "title": "Quantum of Solace",
+     "year": "2008",
+     "score": 0.273
+    },
+    {
+     "title": "Dr. No",
+     "year": "1962",
+     "score": 0.259
+    }
+   ]
+  },
+  {
+   "title": "Titanic",
+   "year": "1997",
+   "recs": [
+    {
+     "title": "The Notebook",
+     "year": "2004",
+     "score": 0.256
+    },
+    {
+     "title": "Under the Same Moon",
+     "year": "2008",
+     "score": 0.246
+    },
+    {
+     "title": "Ghost Ship",
+     "year": "2002",
+     "score": 0.241
+    },
+    {
+     "title": "The Bounty",
+     "year": "1984",
+     "score": 0.228
+    },
+    {
+     "title": "Pirates of the Caribbean: On Stranger Tides",
+     "year": "2011",
+     "score": 0.219
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Two Towers",
+   "year": "2002",
+   "recs": [
+    {
+     "title": "The Lord of the Rings: The Return of the King",
+     "year": "2003",
+     "score": 0.451
+    },
+    {
+     "title": "The Lord of the Rings: The Fellowship of the Ring",
+     "year": "2001",
+     "score": 0.425
+    },
+    {
+     "title": "The Hobbit: The Desolation of Smaug",
+     "year": "2013",
+     "score": 0.409
+    },
+    {
+     "title": "The Hobbit: An Unexpected Journey",
+     "year": "2012",
+     "score": 0.381
+    },
+    {
+     "title": "The Hobbit: The Battle of the Five Armies",
+     "year": "2014",
+     "score": 0.375
+    }
+   ]
+  },
+  {
+   "title": "Suicide Squad",
+   "year": "2016",
+   "recs": [
+    {
+     "title": "Superhero Movie",
+     "year": "2008",
+     "score": 0.251
+    },
+    {
+     "title": "Thunderbirds",
+     "year": "2004",
+     "score": 0.229
+    },
+    {
+     "title": "X-Men",
+     "year": "2000",
+     "score": 0.224
+    },
+    {
+     "title": "Megamind",
+     "year": "2010",
+     "score": 0.217
+    },
+    {
+     "title": "Invasion U.S.A.",
+     "year": "1985",
+     "score": 0.214
+    }
+   ]
+  },
+  {
+   "title": "Batman Begins",
+   "year": "2005",
+   "recs": [
+    {
+     "title": "The Dark Knight",
+     "year": "2008",
+     "score": 0.402
+    },
+    {
+     "title": "Batman",
+     "year": "1966",
+     "score": 0.354
+    },
+    {
+     "title": "Batman",
+     "year": "1989",
+     "score": 0.334
+    },
+    {
+     "title": "The Dark Knight Rises",
+     "year": "2012",
+     "score": 0.318
+    },
+    {
+     "title": "10th & Wolf",
+     "year": "2006",
+     "score": 0.312
+    }
+   ]
+  },
+  {
+   "title": "The Martian",
+   "year": "2015",
+   "recs": [
+    {
+     "title": "Apollo 13",
+     "year": "1995",
+     "score": 0.318
+    },
+    {
+     "title": "Armageddon",
+     "year": "1998",
+     "score": 0.309
+    },
+    {
+     "title": "The Shipping News",
+     "year": "2001",
+     "score": 0.298
+    },
+    {
+     "title": "All Is Lost",
+     "year": "2013",
+     "score": 0.298
+    },
+    {
+     "title": "The Astronaut Farmer",
+     "year": "2006",
+     "score": 0.282
+    }
+   ]
+  },
+  {
+   "title": "Captain America: Civil War",
+   "year": "2016",
+   "recs": [
+    {
+     "title": "Captain America: The First Avenger",
+     "year": "2011",
+     "score": 0.366
+    },
+    {
+     "title": "Iron Man 3",
+     "year": "2013",
+     "score": 0.341
+    },
+    {
+     "title": "Captain America: The Winter Soldier",
+     "year": "2014",
+     "score": 0.334
+    },
+    {
+     "title": "Avengers: Age of Ultron",
+     "year": "2015",
+     "score": 0.31
+    },
+    {
+     "title": "The Avengers",
+     "year": "2012",
+     "score": 0.308
+    }
+   ]
+  },
+  {
+   "title": "Captain America: The First Avenger",
+   "year": "2011",
+   "recs": [
+    {
+     "title": "Captain America: Civil War",
+     "year": "2016",
+     "score": 0.366
+    },
+    {
+     "title": "Red Tails",
+     "year": "2012",
+     "score": 0.343
+    },
+    {
+     "title": "Saints and Soldiers",
+     "year": "2003",
+     "score": 0.327
+    },
+    {
+     "title": "Letters from Iwo Jima",
+     "year": "2006",
+     "score": 0.312
+    },
+    {
+     "title": "Captain America: The Winter Soldier",
+     "year": "2014",
+     "score": 0.301
+    }
+   ]
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone",
+   "year": "2001",
+   "recs": [
+    {
+     "title": "The Adventures of Elmo in Grouchland",
+     "year": "1999",
+     "score": 0.483
+    },
+    {
+     "title": "1982",
+     "year": "2013",
+     "score": 0.481
+    },
+    {
+     "title": "The R.M.",
+     "year": "2003",
+     "score": 0.467
+    },
+    {
+     "title": "Flying By",
+     "year": "2009",
+     "score": 0.465
+    },
+    {
+     "title": "Harry Potter and the Order of the Phoenix",
+     "year": "2007",
+     "score": 0.457
+    }
+   ]
+  },
+  {
+   "title": "Batman v Superman: Dawn of Justice",
+   "year": "2016",
+   "recs": [
+    {
+     "title": "Batman Begins",
+     "year": "2005",
+     "score": 0.302
+    },
+    {
+     "title": "Thor",
+     "year": "2011",
+     "score": 0.302
+    },
+    {
+     "title": "Man of Steel",
+     "year": "2013",
+     "score": 0.29
+    },
+    {
+     "title": "Defendor",
+     "year": "2009",
+     "score": 0.256
+    },
+    {
+     "title": "The Dark Knight",
+     "year": "2008",
+     "score": 0.254
+    }
+   ]
+  },
+  {
+   "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "year": "2003",
+   "recs": [
+    {
+     "title": "Pirates of the Caribbean: Dead Man's Chest",
+     "year": "2006",
+     "score": 0.351
+    },
+    {
+     "title": "Pirates of the Caribbean: On Stranger Tides",
+     "year": "2011",
+     "score": 0.282
+    },
+    {
+     "title": "Pirates of the Caribbean: At World's End",
+     "year": "2007",
+     "score": 0.277
+    },
+    {
+     "title": "VeggieTales: The Pirates Who Don't Do Anything",
+     "year": "2008",
+     "score": 0.273
+    },
+    {
+     "title": "The Pirates! In an Adventure with Scientists!",
+     "year": "2012",
+     "score": 0.247
+    }
+   ]
+  },
+  {
+   "title": "Up",
+   "year": "2009",
+   "recs": [
+    {
+     "title": "Raising Helen",
+     "year": "2004",
+     "score": 0.393
+    },
+    {
+     "title": "Memoirs of an Invisible Man",
+     "year": "1992",
+     "score": 0.333
+    },
+    {
+     "title": "Marley & Me",
+     "year": "2008",
+     "score": 0.325
+    },
+    {
+     "title": "The Truman Show",
+     "year": "1998",
+     "score": 0.316
+    },
+    {
+     "title": "Synecdoche, New York",
+     "year": "2008",
+     "score": 0.3
+    }
+   ]
+  },
+  {
+   "title": "Iron Man 2",
+   "year": "2010",
+   "recs": [
+    {
+     "title": "Krrish",
+     "year": "2006",
+     "score": 0.445
+    },
+    {
+     "title": "Ant-Man",
+     "year": "2015",
+     "score": 0.444
+    },
+    {
+     "title": "The Animal",
+     "year": "2001",
+     "score": 0.429
+    },
+    {
+     "title": "Iron Man 3",
+     "year": "2013",
+     "score": 0.427
+    },
+    {
+     "title": "The Adventures of Elmo in Grouchland",
+     "year": "1999",
+     "score": 0.423
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Age of Ultron",
+   "year": "2015",
+   "recs": [
+    {
+     "title": "Iron Man 3",
+     "year": "2013",
+     "score": 0.355
+    },
+    {
+     "title": "Iron Man 2",
+     "year": "2010",
+     "score": 0.347
+    },
+    {
+     "title": "Iron Man",
+     "year": "2008",
+     "score": 0.336
+    },
+    {
+     "title": "Thor",
+     "year": "2011",
+     "score": 0.323
+    },
+    {
+     "title": "The Avengers",
+     "year": "2012",
+     "score": 0.318
+    }
+   ]
+  }
+ ]
+}

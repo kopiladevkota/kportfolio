@@ -1,0 +1,58 @@
+{
+ "bankMetrics": [
+  {
+   "metric": "accuracy",
+   "value": 0.893
+  },
+  {
+   "metric": "precision",
+   "value": 0.8748425256751616
+  },
+  {
+   "metric": "recall",
+   "value": 0.893
+  },
+  {
+   "metric": "f1_score",
+   "value": 0.8701368001997082
+  },
+  {
+   "metric": "train_accuracy",
+   "value": 0.945125
+  }
+ ],
+ "bankImportance": [
+  {
+   "feature": "duration",
+   "importance": 0.3484967470937851
+  },
+  {
+   "feature": "month",
+   "importance": 0.0981507076367123
+  },
+  {
+   "feature": "age",
+   "importance": 0.0827061647983949
+  },
+  {
+   "feature": "pdays",
+   "importance": 0.0747614370817851
+  },
+  {
+   "feature": "balance",
+   "importance": 0.073876537901004
+  },
+  {
+   "feature": "poutcome",
+   "importance": 0.0684978921705474
+  },
+  {
+   "feature": "day",
+   "importance": 0.0646710212275863
+  },
+  {
+   "feature": "job",
+   "importance": 0.0340323076903011
+  }
+ ]
+}

@@ -10,6 +10,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Fellow',
     period: '2026',
     location: 'Kathmandu',
+    kind: 'fellowship',
     summary:
       'An intensive fellowship run by Code Rush for women in technology in Nepal, with mentored, deadline-driven project work.',
     points: [
@@ -27,6 +28,7 @@ export const experience: ExperienceEntry[] = [
     role: 'AI/ML Developer Intern',
     period: 'May – Sep 2025',
     location: 'Kathmandu',
+    kind: 'internship',
     summary:
       'Built retrieval-augmented generation for a medical question-answering assistant, from document ingestion to the user interface.',
     points: [

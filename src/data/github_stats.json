@@ -1,0 +1,403 @@
+{
+ "totalCommits": 426,
+ "activity": [
+  {
+   "month": "2024-05",
+   "commits": 12
+  },
+  {
+   "month": "2024-06",
+   "commits": 4
+  },
+  {
+   "month": "2024-07",
+   "commits": 0
+  },
+  {
+   "month": "2024-08",
+   "commits": 79
+  },
+  {
+   "month": "2024-09",
+   "commits": 43
+  },
+  {
+   "month": "2024-10",
+   "commits": 6
+  },
+  {
+   "month": "2024-11",
+   "commits": 10
+  },
+  {
+   "month": "2024-12",
+   "commits": 71
+  },
+  {
+   "month": "2025-01",
+   "commits": 8
+  },
+  {
+   "month": "2025-02",
+   "commits": 0
+  },
+  {
+   "month": "2025-03",
+   "commits": 0
+  },
+  {
+   "month": "2025-04",
+   "commits": 1
+  },
+  {
+   "month": "2025-05",
+   "commits": 39
+  },
+  {
+   "month": "2025-06",
+   "commits": 0
+  },
+  {
+   "month": "2025-07",
+   "commits": 0
+  },
+  {
+   "month": "2025-08",
+   "commits": 0
+  },
+  {
+   "month": "2025-09",
+   "commits": 3
+  },
+  {
+   "month": "2025-10",
+   "commits": 60
+  },
+  {
+   "month": "2025-11",
+   "commits": 20
+  },
+  {
+   "month": "2025-12",
+   "commits": 0
+  },
+  {
+   "month": "2026-01",
+   "commits": 10
+  },
+  {
+   "month": "2026-02",
+   "commits": 1
+  },
+  {
+   "month": "2026-03",
+   "commits": 21
+  },
+  {
+   "month": "2026-04",
+   "commits": 0
+  },
+  {
+   "month": "2026-05",
+   "commits": 23
+  },
+  {
+   "month": "2026-06",
+   "commits": 6
+  },
+  {
+   "month": "2026-07",
+   "commits": 9
+  }
+ ],
+ "perRepo": {
+  "C": 100,
+  "Clinic_api": 1,
+  "HMS": 3,
+  "Intellexa-ContentAnalysisAI": 20,
+  "Javascript-web-tech": 28,
+  "ML-projects": 10,
+  "PostgreSQL-CRUD-application": 1,
+  "Youtube-conversational-ai": 5,
+  "appointment_project": 2,
+  "auto_file_organizer": 1,
+  "backend_task": 9,
+  "c_sharp": 3,
+  "django_project_with_github_actions": 4,
+  "dwdm-lab": 1,
+  "github_actions_demo": 1,
+  "kportfolio": 0,
+  "medicalchatbotwith-LLMs-Langchain-pinecone-flaskaws": 29,
+  "mlworkflow_automation": 6,
+  "movierecommendersystem": 14,
+  "nepal_lagani_kosh": 2,
+  "olympics-analysis": 15,
+  "php-web-tech": 29,
+  "poll_mgmt_api_system": 15,
+  "portfolio": 1,
+  "postgres-student-system": 1,
+  "project_coderush": 2,
+  "receipeexplorer": 6,
+  "resume_parser": 6,
+  "skills-introduction-to-github": 1,
+  "spm-lab": 2,
+  "system-info-reporter": 5,
+  "temp_converter_project": 1,
+  "test": 4,
+  "weather-app-dashboard": 5,
+  "web-development-projects": 16,
+  "webtech-assignments": 42,
+  "xml-webtech": 35
+ },
+ "loc": [
+  [
+   "Python",
+   8839
+  ],
+  [
+   "HTML",
+   4135
+  ],
+  [
+   "C/C++",
+   4124
+  ],
+  [
+   "TypeScript",
+   3931
+  ],
+  [
+   "JavaScript",
+   1351
+  ],
+  [
+   "Python (notebooks)",
+   1151
+  ],
+  [
+   "CSS",
+   974
+  ],
+  [
+   "PHP",
+   283
+  ],
+  [
+   "XML/XSLT",
+   243
+  ]
+ ],
+ "tech": [
+  [
+   "pandas",
+   5
+  ],
+  [
+   "NumPy",
+   5
+  ],
+  [
+   "Matplotlib",
+   5
+  ],
+  [
+   "Django",
+   5
+  ],
+  [
+   "PostgreSQL",
+   5
+  ],
+  [
+   "scikit-learn",
+   4
+  ],
+  [
+   "Streamlit",
+   4
+  ],
+  [
+   "LangChain",
+   4
+  ],
+  [
+   "Hugging Face",
+   3
+  ],
+  [
+   "Seaborn",
+   3
+  ],
+  [
+   "FastAPI",
+   2
+  ],
+  [
+   "SQLAlchemy",
+   2
+  ],
+  [
+   "pytest",
+   2
+  ],
+  [
+   "Plotly",
+   2
+  ],
+  [
+   "React",
+   2
+  ],
+  [
+   "LangGraph",
+   2
+  ],
+  [
+   "ChromaDB",
+   2
+  ],
+  [
+   "Groq",
+   2
+  ],
+  [
+   "NLTK",
+   1
+  ],
+  [
+   "Pinecone",
+   1
+  ],
+  [
+   "Flask",
+   1
+  ],
+  [
+   "SHAP",
+   1
+  ],
+  [
+   "Celery",
+   1
+  ],
+  [
+   "Tailwind CSS",
+   1
+  ]
+ ],
+ "techRepos": {
+  "pandas": [
+   "movierecommendersystem",
+   "mlworkflow_automation",
+   "ML-projects",
+   "olympics-analysis",
+   "dwdm-lab"
+  ],
+  "NumPy": [
+   "movierecommendersystem",
+   "mlworkflow_automation",
+   "ML-projects",
+   "olympics-analysis",
+   "dwdm-lab"
+  ],
+  "scikit-learn": [
+   "movierecommendersystem",
+   "mlworkflow_automation",
+   "ML-projects",
+   "dwdm-lab"
+  ],
+  "Matplotlib": [
+   "movierecommendersystem",
+   "mlworkflow_automation",
+   "ML-projects",
+   "olympics-analysis",
+   "dwdm-lab"
+  ],
+  "Streamlit": [
+   "movierecommendersystem",
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai",
+   "olympics-analysis"
+  ],
+  "NLTK": [
+   "movierecommendersystem"
+  ],
+  "LangChain": [
+   "medicalchatbotwith-LLMs-Langchain-pinecone-flaskaws",
+   "mlworkflow_automation",
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai"
+  ],
+  "Pinecone": [
+   "medicalchatbotwith-LLMs-Langchain-pinecone-flaskaws"
+  ],
+  "Hugging Face": [
+   "medicalchatbotwith-LLMs-Langchain-pinecone-flaskaws",
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai"
+  ],
+  "Flask": [
+   "medicalchatbotwith-LLMs-Langchain-pinecone-flaskaws"
+  ],
+  "Django": [
+   "django_project_with_github_actions",
+   "appointment_project",
+   "poll_mgmt_api_system",
+   "mlworkflow_automation",
+   "temp_converter_project"
+  ],
+  "FastAPI": [
+   "backend_task",
+   "mlworkflow_automation"
+  ],
+  "SQLAlchemy": [
+   "backend_task",
+   "mlworkflow_automation"
+  ],
+  "pytest": [
+   "backend_task",
+   "mlworkflow_automation"
+  ],
+  "PostgreSQL": [
+   "appointment_project",
+   "poll_mgmt_api_system",
+   "mlworkflow_automation",
+   "postgres-student-system",
+   "PostgreSQL-CRUD-application"
+  ],
+  "Seaborn": [
+   "mlworkflow_automation",
+   "ML-projects",
+   "olympics-analysis"
+  ],
+  "Plotly": [
+   "mlworkflow_automation",
+   "olympics-analysis"
+  ],
+  "SHAP": [
+   "mlworkflow_automation"
+  ],
+  "Celery": [
+   "mlworkflow_automation"
+  ],
+  "React": [
+   "mlworkflow_automation",
+   "weather-app-dashboard"
+  ],
+  "LangGraph": [
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai"
+  ],
+  "ChromaDB": [
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai"
+  ],
+  "Groq": [
+   "Intellexa-ContentAnalysisAI",
+   "Youtube-conversational-ai"
+  ],
+  "Tailwind CSS": [
+   "weather-app-dashboard"
+  ]
+ }
+}

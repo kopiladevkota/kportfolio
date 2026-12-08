@@ -1,48 +1,55 @@
 import { Section } from '../components/Section';
-import { Timeline } from '../components/Timeline';
+import { Icon } from '../components/Icon';
 import { experience, otherInternships } from '../content/experience';
 import type { SectionConfig } from '../site.config';
+
+const kindIcon = { fellowship: 'award', internship: 'briefcase', job: 'briefcase' } as const;
 
 export function Experience({ config }: { config: SectionConfig }) {
   return (
     <Section config={config}>
-      <Timeline
-        items={experience.map((e) => ({
-          key: e.organisation,
-          period: e.period,
-          title: e.role,
-          subtitle: (
-            <>
-              {e.organisation}
-              {e.location ? `, ${e.location}` : ''}
-            </>
-          ),
-          body: (
-            <div className="prose">
+      <ol className="timeline">
+        {experience.map((e) => (
+          <li key={e.organisation} className="timeline__item" data-reveal>
+            <span className="timeline__icon">
+              <Icon name={kindIcon[e.kind]} size={18} />
+            </span>
+            <div className="timeline__card spot">
+              <p className="timeline__period">{e.period}</p>
+              <h3>{e.role}</h3>
+              <p className="timeline__org">
+                {e.organisation}
+                {e.location ? `, ${e.location}` : ''}
+              </p>
               <p>{e.summary}</p>
               {e.points && (
-                <ul className="prose__list">
-                  {e.points.map((pt, i) => (
-                    <li key={i}>{pt}</li>
+                <ul className="ticks">
+                  {e.points.map((p, i) => (
+                    <li key={i}>{p}</li>
                   ))}
                 </ul>
               )}
               {e.link && (
-                <p className="timeline__link">
-                  <a href={e.link.href} target="_blank" rel="noopener">
-                    {e.link.label}
-                  </a>
-                </p>
+                <a className="textlink" href={e.link.href} target="_blank" rel="noopener">
+                  {e.link.label}
+                </a>
               )}
             </div>
-          ),
-        }))}
-      />
-      {otherInternships.organisations.length > 0 && (
-        <p className="timeline__coda">
-          Also interned at {otherInternships.organisations.join(' and ')}. {otherInternships.note}
-        </p>
-      )}
+          </li>
+        ))}
+        {otherInternships.organisations.length > 0 && (
+          <li className="timeline__item" data-reveal>
+            <span className="timeline__icon">
+              <Icon name="briefcase" size={18} />
+            </span>
+            <div className="timeline__card spot">
+              <p className="timeline__period">Internships</p>
+              <h3>{otherInternships.organisations.join(' · ')}</h3>
+              <p>{otherInternships.note}</p>
+            </div>
+          </li>
+        )}
+      </ol>
     </Section>
   );
 }

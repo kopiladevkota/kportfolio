@@ -1,7 +1,7 @@
 /**
  * Shared shapes for every content file in src/content.
- * TypeScript checks your edits against these when you run `npm run build`,
- * so a typo in a field name fails loudly instead of silently breaking a section.
+ * `npm run build` type-checks your edits against these, so a typo in a field
+ * name fails loudly instead of silently breaking a section.
  */
 
 export interface Link {
@@ -9,16 +9,18 @@ export interface Link {
   href: string;
 }
 
-/** A screenshot or other raster image shown as a numbered, captioned figure. */
-export interface ImageFigure {
-  kind: 'image';
-  /** Path under /public, without the size suffix. Export -640.webp, -1000.webp and -1400.webp versions. */
+/**
+ * A raster image exported at several widths, e.g. /images/projects/x-480.webp,
+ * x-960.webp. `src` is the path without the "-480.webp" suffix.
+ */
+export interface Picture {
   src: string;
-  /** Intrinsic width and height of the original image (keeps layout stable). */
   width: number;
   height: number;
+  /** The widths that exist on disk, smallest first. */
+  widths: number[];
   alt: string;
-  caption: string;
+  caption?: string;
 }
 
 /** One box in a flow diagram. `detail` is a short second line. */
@@ -30,43 +32,51 @@ export interface DiagramNode {
 /** A step is a single node, or several nodes that run side by side (a branch). */
 export type DiagramStep = DiagramNode | { branch: DiagramNode[]; note?: string };
 
-/** An architecture or data-flow diagram drawn by the site from plain data. */
-export interface DiagramFigure {
-  kind: 'diagram';
+export interface Diagram {
   steps: DiagramStep[];
   caption: string;
 }
 
-export type Figure = ImageFigure | DiagramFigure;
+export type ProjectCategory = 'AI & LLMs' | 'Machine learning' | 'Data analytics' | 'Back end & APIs' | 'Web & tools';
+
+/** Drawn cover art for projects without a screenshot. */
+export type CoverArt = 'recommender' | 'api' | 'terminal' | 'notebook';
+
+/** Interactive chart shown inside a project's case study. */
+export type ProjectStory = 'automl' | 'olympics' | 'recommender';
+
+export interface Metric {
+  value: string;
+  label: string;
+}
 
 export interface Project {
-  /** Used for the page anchor (#work-<id>). Keep it short, lowercase, no spaces. */
+  /** Used for the page anchor (#work-<id>). Lowercase, no spaces. */
   id: string;
   title: string;
-  /** One sentence shown under the title. */
+  /** One sentence shown on the card. */
   summary: string;
-  /** When and in what context it was built, e.g. "Jun – Jul 2026, Code Like Her Fellowship". */
+  category: ProjectCategory;
+  /** Featured projects get a larger card and are listed first. */
+  featured: boolean;
   period: string;
   role?: string;
-  problem: string;
-  approach: string;
-  highlights: string[];
+  /** Card image: a screenshot (Picture) or a drawn illustration (CoverArt). */
+  cover: Picture | CoverArt;
+  /** Up to three headline numbers. Only documented, measured results. */
+  metrics?: Metric[];
+  problem?: string;
+  approach?: string;
+  highlights?: string[];
   applications?: string;
-  /** Only documented, verifiable outcomes. Leave out rather than guess. */
-  outcome?: string;
   stack: string[];
   repo: string;
   demo?: string;
   writeup?: Link;
-  figures: Figure[];
-}
-
-export interface MinorProject {
-  title: string;
-  description: string;
-  stack: string;
-  year: string;
-  links: Link[];
+  /** Extra screenshots shown in the case study. */
+  gallery?: Picture[];
+  diagram?: Diagram;
+  story?: ProjectStory;
 }
 
 export interface ExperienceEntry {
@@ -74,6 +84,7 @@ export interface ExperienceEntry {
   role: string;
   period: string;
   location?: string;
+  kind: 'fellowship' | 'internship' | 'job';
   summary: string;
   points?: string[];
   link?: Link;
@@ -86,10 +97,13 @@ export interface EducationEntry {
   detail?: string;
 }
 
+export type SkillIcon = 'brain' | 'chart' | 'sigma' | 'bot' | 'server' | 'layout' | 'database' | 'rocket' | 'code';
+
 export interface SkillGroup {
   name: string;
+  icon: SkillIcon;
   items: string[];
-  /** Optional: where this skill group is evidenced (shown as a small note). */
+  /** Where this skill group can be seen in your work. */
   evidence?: string;
 }
 
@@ -100,20 +114,19 @@ export interface Certification {
   credential?: string;
 }
 
-export interface Highlight {
-  year: string;
-  title: string;
-  detail: string;
-  link?: Link;
-}
+export type ArticleTopic = 'AI agents' | 'AI engineering' | 'AI search (AEO/GEO)';
 
 export interface Article {
   title: string;
+  /** Display date, e.g. "Aug 2, 2026". */
   date: string;
   /** ISO date, used for sorting and the <time> element. */
   isoDate: string;
   summary: string;
   href: string;
+  topic: ArticleTopic;
+  tags: string[];
+  cover?: Picture;
 }
 
 export interface Interest {

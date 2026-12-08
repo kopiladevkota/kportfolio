@@ -2,7 +2,7 @@
   "name": "kportfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Personal portfolio of Kopila Devkota, AI/ML engineer.",
+  "description": "Personal portfolio of Kopila Devkota: data scientist, data analyst, statistical programmer and AI/ML engineer.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@fontsource-variable/source-serif-4": "^5.2.0",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.2.0",
     "lucide-react": "^0.540.0",
     "react": "^19.1.0",

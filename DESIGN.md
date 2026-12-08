@@ -2,30 +2,41 @@
 
 ## Idea
 
-The site is set like a short research monograph about one person's work. Projects are written as case studies with numbered, captioned figures; supporting facts (stack, dates, links) sit in margin notes beside the text, in the manner of Edward Tufte's books. The aim is for a recruiter to skim it in a minute and for an engineer or researcher to find the substance they need to judge it.
+A night-sky data lab. The page is dark navy with gold and teal light, so charts, metrics and screenshots read the way they do on an analyst's dashboard. It sells Kopila as someone who works with data rather than describing it: the numbers on the page come from her own repositories, notebooks and exported model metrics, and several of them can be played with.
 
-## The one memorable element
+## The memorable parts
 
-**Figure 1**, in the hero, shows five stages of the work (data, models, retrieval, agents, explanation) as points with a smooth curve fitted through them, like a plotted series. Each point links to the project that demonstrates that stage. The curve is revealed once on page load, the only animation that runs without the visitor doing something, and it is skipped when the visitor has asked for reduced motion.
+- **Hero.** A slow particle network drawn on a canvas (the "sparks"), a typed line cycling through her four roles, and her portrait in an orbit ring with four live figures from her work: commits since 2024, public repositories, records analysed in one dashboard and articles published.
+- **Data stories.** Interactive charts rebuilt from her projects: 120 years of Summer Olympics (switch between nations, athletes, events and share of women), the all-time medal table, the AutoML Agent's feature importances and a working film recommender that uses the same cosine-similarity pipeline as her project.
+- **Case studies.** Each project card opens a dialog with a screenshot gallery, headline metrics, the problem, the approach, a drawn architecture diagram and, where there is one, the matching data story.
 
-## Tokens
+Everything else stays quiet: cards, a timeline and plain lists.
 
-| Role | Value | Notes |
-| --- | --- | --- |
-| Paper (ivory) | `#f5f3eb` | Page background |
-| Paper, deep | `#ece8dc` | Figure plates |
-| Ink (Prussian navy) | `#13233f` | Hero, header, contact, headings |
-| Text (charcoal) | `#24272d` | Body copy, 13.5:1 on paper |
-| Muted | `#555b66` | Captions and notes, 6.2:1 on paper |
-| Accent (verdigris) | `#2b6e61` | Links and markers, 5.4:1 on paper |
-| Accent on navy | `#8fcab9` | 8.5:1 on ink |
+## Tokens (src/styles/tokens.css)
 
-Verdigris is the green patina on old brass instruments. It was chosen instead of the usual terracotta or gold so the palette reads as scientific rather than decorative.
+| Role | Value |
+| --- | --- |
+| Background | `#070b16`, raised `#0b1222` |
+| Cards | `#0f182d`, hover `#142039` |
+| Text | `#e8edf6`, secondary `#c3cddd`, muted `#94a3b8` |
+| Gold (primary accent, calls to action, metrics) | `#f2b84b` |
+| Teal (data, links, chart series) | `#2dd4bf` |
+| Violet, rose, sky (extra chart series and skill icons) | `#a78bfa`, `#fb7185`, `#60a5fa` |
 
-**Type:** Source Serif 4 (variable, with optical sizes) for reading and headings, and IBM Plex Sans for the interface, diagrams and small data. The scale is a major third (1.25) on an 18 px base. Body measure is capped at 40 rem (about 70 characters).
+Type: Source Serif 4 for headings and the name (a slimmed variable font with optical sizes 20 to 60), IBM Plex Sans for body text and IBM Plex Mono for figures, dates, tags and code-like labels. All self-hosted.
 
-**Layout:** a three-column grid on wide screens (section title rail 12.5 rem, main column 40 rem, margin 15 rem). Below 1200 px the rail folds above the content, below 992 px the margin notes move under the text, and below 640 px Figure 1 and the diagrams turn vertical.
+## Motion
 
-## Deliberately avoided
+- Hero entrance, canvas, typed roles and the orbit run once or loop gently; sections fade in as they scroll into view; cards follow the pointer with a soft spotlight.
+- The canvas pauses when the hero leaves the screen or the tab is hidden.
+- With reduced motion requested, the canvas draws a single still frame, the roles change without typing and nothing slides in.
 
-Skill percentage bars, stat counters, identical rounded cards with drop shadows, gradient washes, glassmorphism, all-caps eyebrow labels, and scroll-triggered fade-ins on every section.
+## Charts
+
+Hand-written SVG components in `src/charts/` (line, columns, horizontal bars, donut). No chart library: they are small, pre-render to static HTML, and take the site's colours and fonts. Each chart states its source under it.
+
+## Content rules
+
+- No skill percentages or proficiency meters. Skills are grouped and each group says which projects use it.
+- Metrics are only those she measured and published (exported model metrics, notebook outputs, dataset sizes).
+- Copy is written from her point of view, in plain British English.

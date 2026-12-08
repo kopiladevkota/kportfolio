@@ -27,7 +27,7 @@ if (cssLink) {
   const css = await readFile(path.join(dist, 'assets', cssLink[1]), 'utf8');
   html = html.replace(cssLink[0], `<style>${css}</style>`);
 }
-const heroFont = assets.find((f) => /^source-serif-4-latin-opsz-normal-.*\.woff2$/.test(f));
+const heroFont = assets.find((f) => /^source-serif-4-latin-normal-.*\.woff2$/.test(f));
 if (heroFont && process.env.PRELOAD_FONT !== '0') {
   html = html.replace('</title>', `</title>\n    <link rel="preload" href="/assets/${heroFont}" as="font" type="font/woff2" crossorigin />`);
 }

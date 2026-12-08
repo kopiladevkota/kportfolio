@@ -1,0 +1,288 @@
+{
+ "overTime": [
+  {
+   "Year": 1896,
+   "nations": 12,
+   "events": 43,
+   "athletes": 176,
+   "womenPct": 0.0
+  },
+  {
+   "Year": 1900,
+   "nations": 31,
+   "events": 90,
+   "athletes": 1220,
+   "womenPct": 1.9
+  },
+  {
+   "Year": 1904,
+   "nations": 14,
+   "events": 95,
+   "athletes": 650,
+   "womenPct": 0.9
+  },
+  {
+   "Year": 1906,
+   "nations": 20,
+   "events": 74,
+   "athletes": 841,
+   "womenPct": 0.7
+  },
+  {
+   "Year": 1908,
+   "nations": 22,
+   "events": 109,
+   "athletes": 2024,
+   "womenPct": 2.2
+  },
+  {
+   "Year": 1912,
+   "nations": 28,
+   "events": 107,
+   "athletes": 2409,
+   "womenPct": 2.2
+  },
+  {
+   "Year": 1920,
+   "nations": 29,
+   "events": 158,
+   "athletes": 2675,
+   "womenPct": 2.9
+  },
+  {
+   "Year": 1924,
+   "nations": 45,
+   "events": 131,
+   "athletes": 3256,
+   "womenPct": 4.8
+  },
+  {
+   "Year": 1928,
+   "nations": 46,
+   "events": 122,
+   "athletes": 3246,
+   "womenPct": 9.6
+  },
+  {
+   "Year": 1932,
+   "nations": 47,
+   "events": 131,
+   "athletes": 1922,
+   "womenPct": 10.5
+  },
+  {
+   "Year": 1936,
+   "nations": 49,
+   "events": 150,
+   "athletes": 4482,
+   "womenPct": 8.1
+  },
+  {
+   "Year": 1948,
+   "nations": 58,
+   "events": 153,
+   "athletes": 4402,
+   "womenPct": 10.1
+  },
+  {
+   "Year": 1952,
+   "nations": 66,
+   "events": 149,
+   "athletes": 4931,
+   "womenPct": 10.6
+  },
+  {
+   "Year": 1956,
+   "nations": 70,
+   "events": 151,
+   "athletes": 3346,
+   "womenPct": 11.5
+  },
+  {
+   "Year": 1960,
+   "nations": 82,
+   "events": 150,
+   "athletes": 5348,
+   "womenPct": 11.5
+  },
+  {
+   "Year": 1964,
+   "nations": 93,
+   "events": 163,
+   "athletes": 5134,
+   "womenPct": 13.2
+  },
+  {
+   "Year": 1968,
+   "nations": 110,
+   "events": 172,
+   "athletes": 5552,
+   "womenPct": 14.1
+  },
+  {
+   "Year": 1972,
+   "nations": 119,
+   "events": 193,
+   "athletes": 7105,
+   "womenPct": 14.9
+  },
+  {
+   "Year": 1976,
+   "nations": 90,
+   "events": 198,
+   "athletes": 6070,
+   "womenPct": 20.8
+  },
+  {
+   "Year": 1980,
+   "nations": 80,
+   "events": 203,
+   "athletes": 5252,
+   "womenPct": 21.4
+  },
+  {
+   "Year": 1984,
+   "nations": 138,
+   "events": 221,
+   "athletes": 6791,
+   "womenPct": 23.1
+  },
+  {
+   "Year": 1988,
+   "nations": 155,
+   "events": 237,
+   "athletes": 8443,
+   "womenPct": 26.1
+  },
+  {
+   "Year": 1992,
+   "nations": 167,
+   "events": 257,
+   "athletes": 9380,
+   "womenPct": 29.0
+  },
+  {
+   "Year": 1996,
+   "nations": 195,
+   "events": 271,
+   "athletes": 10324,
+   "womenPct": 34.0
+  },
+  {
+   "Year": 2000,
+   "nations": 198,
+   "events": 300,
+   "athletes": 10639,
+   "womenPct": 38.2
+  },
+  {
+   "Year": 2004,
+   "nations": 199,
+   "events": 301,
+   "athletes": 10537,
+   "womenPct": 40.7
+  },
+  {
+   "Year": 2008,
+   "nations": 201,
+   "events": 302,
+   "athletes": 10880,
+   "womenPct": 42.3
+  },
+  {
+   "Year": 2012,
+   "nations": 202,
+   "events": 302,
+   "athletes": 10502,
+   "womenPct": 44.2
+  },
+  {
+   "Year": 2016,
+   "nations": 203,
+   "events": 306,
+   "athletes": 11174,
+   "womenPct": 45.0
+  }
+ ],
+ "medalTop10": [
+  {
+   "region": "USA",
+   "Gold": 1035,
+   "Silver": 802,
+   "Bronze": 708,
+   "total": 2545
+  },
+  {
+   "region": "Russia",
+   "Gold": 592,
+   "Silver": 498,
+   "Bronze": 487,
+   "total": 1577
+  },
+  {
+   "region": "Germany",
+   "Gold": 444,
+   "Silver": 457,
+   "Bronze": 491,
+   "total": 1392
+  },
+  {
+   "region": "UK",
+   "Gold": 278,
+   "Silver": 317,
+   "Bronze": 300,
+   "total": 895
+  },
+  {
+   "region": "France",
+   "Gold": 234,
+   "Silver": 256,
+   "Bronze": 287,
+   "total": 777
+  },
+  {
+   "region": "China",
+   "Gold": 228,
+   "Silver": 163,
+   "Bronze": 154,
+   "total": 545
+  },
+  {
+   "region": "Italy",
+   "Gold": 219,
+   "Silver": 191,
+   "Bronze": 198,
+   "total": 608
+  },
+  {
+   "region": "Hungary",
+   "Gold": 178,
+   "Silver": 154,
+   "Bronze": 172,
+   "total": 504
+  },
+  {
+   "region": "Sweden",
+   "Gold": 150,
+   "Silver": 175,
+   "Bronze": 188,
+   "total": 513
+  },
+  {
+   "region": "Australia",
+   "Gold": 150,
+   "Silver": 171,
+   "Bronze": 197,
+   "total": 518
+  }
+ ],
+ "headline": {
+  "editions": 28,
+  "hosts": 23,
+  "sports": 52,
+  "events": 651,
+  "nations": 205,
+  "athletes": 116122
+ },
+ "rowsRaw": 271116
+}

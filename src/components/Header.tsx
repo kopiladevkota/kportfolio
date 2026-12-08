@@ -7,69 +7,63 @@ const navItems = sections.filter((s) => s.enabled && s.navLabel);
 export function Header() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
 
-  // Highlight the menu item for the section currently in view.
   useEffect(() => {
-    const targets = navItems
-      .map((s) => document.getElementById(s.id))
-      .filter((el): el is HTMLElement => el !== null);
-    if (!('IntersectionObserver' in window) || targets.length === 0) return;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.filter((e) => e.isIntersecting);
-        if (visible.length > 0) setActive(visible[0].target.id);
-      },
-      { rootMargin: '-35% 0px -60% 0px' },
-    );
-    targets.forEach((t) => observer.observe(t));
-    return () => observer.disconnect();
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Close the mobile menu with Escape.
+  // Highlight the menu item for the section in view.
+  useEffect(() => {
+    const targets = navItems.map((s) => document.getElementById(s.id)).filter((el): el is HTMLElement => el !== null);
+    if (!('IntersectionObserver' in window) || targets.length === 0) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting);
+        if (visible.length) setActive(visible[0].target.id);
+      },
+      { rootMargin: '-40% 0px -55% 0px' },
+    );
+    targets.forEach((t) => io.observe(t));
+    return () => io.disconnect();
+  }, []);
+
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpen(false);
-    };
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
   return (
-    <header className="site-header">
+    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="site-header__inner">
-        <a className="site-header__brand" href="#top">
-          <span className="site-header__mark" aria-hidden="true">
-            K<span>D</span>
+        <a className="brand" href="#top">
+          <span className="brand__mark" aria-hidden="true">
+            K<i>D</i>
           </span>
-          <span className="site-header__name">{site.name}</span>
+          <span className="brand__name">{site.name}</span>
         </a>
-
-        <button
-          type="button"
-          className="site-header__toggle"
-          aria-expanded={open}
-          aria-controls="site-nav"
-          onClick={() => setOpen((v) => !v)}
-        >
+        <button type="button" className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((v) => !v)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           <span>{open ? 'Close' : 'Menu'}</span>
         </button>
-
         <nav id="site-nav" className="site-nav" data-open={open} aria-label="Sections">
           <ul>
             {navItems.map((s) => (
               <li key={s.id}>
-                <a
-                  href={`#${s.id}`}
-                  aria-current={active === s.id ? 'location' : undefined}
-                  onClick={() => setOpen(false)}
-                >
+                <a href={`#${s.id}`} aria-current={active === s.id ? 'location' : undefined} onClick={() => setOpen(false)}>
                   {s.navLabel}
                 </a>
               </li>
             ))}
           </ul>
+          <a className="btn btn--gold btn--sm site-nav__cta" href="#contact" onClick={() => setOpen(false)}>
+            Hire me
+          </a>
         </nav>
       </div>
     </header>
