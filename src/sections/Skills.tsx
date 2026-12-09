@@ -9,15 +9,15 @@ import type { SectionConfig } from '../site.config';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const langColors: Record<string, string> = {
-  Python: '#2dd4bf',
-  'Python (notebooks)': '#5eead4',
-  TypeScript: '#60a5fa',
-  JavaScript: '#f2b84b',
-  HTML: '#fb7185',
-  CSS: '#a78bfa',
-  'C/C++': '#94a3b8',
-  PHP: '#818cf8',
-  'XML/XSLT': '#64748b',
+  Python: 'var(--teal)',
+  'Python (notebooks)': 'var(--teal-2)',
+  TypeScript: 'var(--sky)',
+  JavaScript: 'var(--gold)',
+  HTML: 'var(--rose)',
+  CSS: 'var(--violet)',
+  'C/C++': 'var(--muted)',
+  PHP: 'var(--indigo)',
+  'XML/XSLT': 'var(--faint)',
 };
 
 export function Skills({ config }: { config: SectionConfig }) {

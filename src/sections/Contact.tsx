@@ -22,8 +22,8 @@ export function Contact({ config }: { config: SectionConfig }) {
       <div className="contact spot" data-reveal>
         <div className="contact__main">
           <p className="contact__lead">
-            Hiring for a data science, data analyst, statistical programming or AI/ML role? Running a research project, or need a dashboard or an AI assistant
-            built on your data? I would like to hear about it.
+            Working with clinical or research data, planning an analysis, or need a dashboard or an AI assistant built on your data? I would like to hear
+            about it.
           </p>
           <div className="contact__email">
             <a className="btn btn--gold" href={`mailto:${profile.email}`}>

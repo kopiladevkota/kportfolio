@@ -22,7 +22,7 @@ export const projects: Project[] = [
     category: 'Machine learning',
     featured: true,
     period: 'Jun – Jul 2026',
-    role: 'Sole developer, Code Like Her Fellowship',
+    role: 'Sole developer, Code Like Her full-stack training programme',
     cover: pic('projects/automl-cover', 'AutoML Agent promotional graphic: a dark dashboard with model counts, a performance line chart, a model table and feature-importance bars.'),
     metrics: [
       { value: '89.3%', label: 'accuracy, bank-marketing model' },

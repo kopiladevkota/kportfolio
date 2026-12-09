@@ -28,6 +28,10 @@ export const images = {
   'blog/agentic-ai-explained': { width: 960, height: 640, widths: [480, 960] },
   'blog/agents-vs-agentic': { width: 960, height: 640, widths: [480, 960] },
   'blog/citation-tracking': { width: 960, height: 540, widths: [480, 960] },
+  'certificates/omway-internship': { width: 1317, height: 1372, widths: [480, 960, 1317] },
+  'certificates/nobel-fundamentals': { width: 1400, height: 933, widths: [480, 960, 1400] },
+  'certificates/cair-research-writing': { width: 1112, height: 1568, widths: [480, 960, 1112] },
+  'certificates/kaggle-intro-ml': { width: 1400, height: 864, widths: [480, 960, 1400] },
 } as const;
 
 export type ImageKey = keyof typeof images;

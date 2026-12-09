@@ -1,16 +1,25 @@
 /*
  * Design tokens. Change the look of the whole site from here.
  *
- * A deep "observatory" navy with two working accents: warm gold for
- * emphasis and calls to action, and teal for data and interaction. Violet and
- * rose only appear as extra chart series.
+ * Two themes share one idea, an observatory: the dark theme is the night
+ * sky (deep navy, warm gold for emphasis, teal for data); the light theme is
+ * the same instruments by day (cool paper white, darker gold and teal so
+ * text stays readable). The theme is set on <html data-theme="dark|light">
+ * by the inline script in index.html and the toggle in the header.
+ *
+ * Colours with an "-rgb" twin are written as channels so they can be used
+ * with any opacity: rgb(var(--gold-rgb) / 0.3).
  */
-:root {
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
   /* Surfaces */
   --bg: #070b16;
   --bg-2: #0b1222;
   --card: #0f182d;
   --card-2: #142039;
+  --frame: #0a1122;
   --line: rgba(148, 163, 184, 0.14);
   --line-strong: rgba(148, 163, 184, 0.28);
 
@@ -18,16 +27,95 @@
   --text: #e8edf6;
   --text-2: #c3cddd;
   --muted: #94a3b8;
+  --faint: #64748b;
+  --link: #5eead4;
 
   /* Accents */
   --gold: #f2b84b;
-  --gold-soft: rgba(242, 184, 75, 0.14);
+  --gold-hi: #f7d58a;
+  --gold-lo: #e08e2b;
+  --on-gold: #1a1204;
+  --btn-a: #f7c968;
+  --btn-b: #f2b84b;
   --teal: #2dd4bf;
-  --teal-soft: rgba(45, 212, 191, 0.13);
+  --teal-2: #5eead4;
   --violet: #a78bfa;
   --rose: #fb7185;
   --sky: #60a5fa;
+  --indigo: #818cf8;
+  --silver: #cbd5e1;
+  --bronze: #c2783e;
 
+  /* Channels for translucent use */
+  --bg-rgb: 7 11 22;
+  --card-rgb: 15 24 45;
+  --gold-rgb: 242 184 75;
+  --teal-rgb: 45 212 191;
+  --violet-rgb: 167 139 250;
+  --rose-rgb: 251 113 133;
+  --sky-rgb: 96 165 250;
+  --slate-rgb: 148 163 184;
+  --ink-rgb: 255 255 255;
+  --shadow-rgb: 0 0 0;
+  --backdrop: rgba(3, 6, 14, 0.78);
+
+  /* How strongly glows, sparks and shadows show (light theme tones them down) */
+  --glow-k: 1;
+  --shadow-k: 1;
+
+  --gold-soft: rgb(var(--gold-rgb) / 0.14);
+  --teal-soft: rgb(var(--teal-rgb) / 0.13);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f4f6fa;
+  --bg-2: #eaeef5;
+  --card: #ffffff;
+  --card-2: #f1f4f9;
+  --frame: #dfe5ee;
+  --line: rgba(30, 41, 59, 0.12);
+  --line-strong: rgba(30, 41, 59, 0.22);
+
+  --text: #0c1730;
+  --text-2: #34425e;
+  --muted: #556179;
+  --faint: #7a859a;
+  --link: #064f47;
+
+  --gold: #8f5800;
+  --gold-hi: #c98a12;
+  --gold-lo: #8a4f00;
+  --on-gold: #1a1204;
+  --btn-a: #f6c560;
+  --btn-b: #e9a92e;
+  --teal: #086c62;
+  --teal-2: #0f9488;
+  --violet: #6544d1;
+  --rose: #c0334b;
+  --sky: #2259c4;
+  --indigo: #4f46e5;
+  --silver: #94a3b8;
+  --bronze: #a8612a;
+
+  --bg-rgb: 244 246 250;
+  --card-rgb: 255 255 255;
+  --gold-rgb: 201 138 18;
+  --teal-rgb: 8 128 116;
+  --violet-rgb: 101 68 209;
+  --rose-rgb: 192 51 75;
+  --sky-rgb: 34 89 196;
+  --slate-rgb: 71 85 105;
+  --ink-rgb: 15 23 42;
+  --shadow-rgb: 15 23 42;
+  --backdrop: rgba(15, 23, 42, 0.45);
+
+  --glow-k: 0.75;
+  --shadow-k: 0.22;
+}
+
+:root {
   /* Type */
   --font-display: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
   --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -49,5 +137,5 @@
   --radius: 14px;
   --radius-sm: 8px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
-  --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.65);
+  --shadow: 0 24px 60px -24px rgb(var(--shadow-rgb) / calc(0.65 * var(--shadow-k)));
 }

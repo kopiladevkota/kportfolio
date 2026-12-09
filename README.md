@@ -112,11 +112,24 @@ Delete its `{ ... }` block (including the trailing comma) from the content file.
 
 ### Add experience
 
-In `src/content/experience.ts`, copy an entry in `experience` and edit it (newest first). `kind` is `'fellowship'`, `'internship'` or `'job'` and sets the timeline icon. When you have role titles and dates for Advanced Autonomics or Quasar Technology, move them from `otherInternships` into `experience` as full entries.
+In `src/content/experience.ts`, copy an entry and edit it. The list runs oldest first, the order the timeline reads in. To show the newest role at the top instead, set `experienceOrder: 'newest-first'` in `src/site.config.ts`.
+
+- `kind` is `'volunteer'`, `'internship'`, `'training'` or `'job'` and sets the timeline icon.
+- `tags` are small labels such as `'Part-time'` or `'Remote'`.
+- `current: true` marks the role you hold now (teal highlight and a "Current role" label). Also update `now` in `profile.ts`, which shows the current role in the hero.
+- `learned` lists the skills from that role as chips.
 
 ### Add a certification
 
-In `src/content/certifications.ts` add `{ title, issuer, date, credential }`. `credential` is the public verification URL; leave it out if there isn't one.
+In `src/content/certifications.ts`, copy an entry and set its `group` to one of the groups listed at the top of that file (add a group there to create a new heading).
+
+- `credential`: the public verification URL. Leave it out if there isn't one.
+- `summary`: one or two sentences on what it covered.
+- `image`: a photo or scan of the certificate. Export it with `python3 scripts/export-image.py photo.jpg certificates/short-name`, paste the printed line into `src/content/images.ts`, then use `pic('certificates/short-name', 'alt text')`. Visitors can open it full size.
+
+### Update education
+
+Edit `src/content/education.ts`. `results` takes any number of `{ label, value }` pairs (for example `{ label: 'GPA', value: '3.95' }`) and shows them as highlighted figures.
 
 ### Refresh the charts
 
@@ -132,7 +145,11 @@ Set `showPhone: true` in `src/site.config.ts`. It is off by default because the 
 
 ### Change colours or fonts
 
-Edit `src/styles/tokens.css`. Every colour, font and size on the site comes from there.
+Edit `src/styles/tokens.css`. Every colour, font and size on the site comes from there. The file has one block for the dark theme and one for the light theme; change a colour in both.
+
+### Light and dark theme
+
+Visitors switch theme with the sun/moon button in the header, and their choice is remembered on that device. Until they choose, the site follows their device setting. The small script in `index.html` applies the theme before the page appears, so it never flashes the wrong colours.
 
 ### Use a custom domain
 
@@ -164,7 +181,7 @@ Cloudflare picks up `functions/api/medium.js` on its own; there is nothing to co
 
 ## Quality checks used
 
-- Accessibility: axe-core (WCAG 2.1 AA rules) at desktop and mobile widths, with no violations. Keyboard focus is visible, the case-study dialog returns focus to its card, and every animation stops when the visitor asks for reduced motion.
+- Accessibility: axe-core (WCAG 2.1 AA rules) at desktop and mobile widths in both themes, with no violations. Keyboard focus is visible, the case-study dialog returns focus to its card, and every animation stops when the visitor asks for reduced motion.
 - Lighthouse on the production build: desktop 99 for performance and 100 for accessibility, best practices and SEO; mobile 82 for performance (simulated slow 4G) and 100 for the rest.
 - No console errors; no horizontal overflow at 390, 900 or 1440 px.
 - Every number on the site comes from Kopila's own repositories, exported metrics, notebooks or published write-ups; `analysis/portfolio-data.ipynb` shows how the chart data was computed.

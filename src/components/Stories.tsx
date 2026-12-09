@@ -152,7 +152,7 @@ export function RecommenderStory() {
         bars={film.recs.map((r) => ({ label: r.title, note: r.year, value: r.score }))}
         format={(v) => v.toFixed(2)}
         max={0.5}
-        color="linear-gradient(90deg, var(--gold), #f59e0b)"
+        color="linear-gradient(90deg, var(--gold), var(--gold-lo))"
       />
       <p className="story__source">Score is cosine similarity (0 to 1) between bag-of-words tag vectors: overview, genres, keywords, top cast and director.</p>
     </div>

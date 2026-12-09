@@ -7,6 +7,20 @@ import type { SkillGroup } from './types';
  */
 export const skills: SkillGroup[] = [
   {
+    name: 'Clinical programming (SAS and R)',
+    icon: 'sigma',
+    items: [
+      'SAS programming',
+      'R programming',
+      'dplyr and the tidyverse',
+      'CDISC SDTM domains',
+      'ADaM datasets (ADSL, ADAE, ADLB)',
+      'Tables, listings and figures (TFLs)',
+      'Clinical trial data analysis',
+    ],
+    evidence: 'Data Scientist at Nimble Clinical Research (Sep 2026 – present)',
+  },
+  {
     name: 'Data science and machine learning',
     icon: 'brain',
     items: [
@@ -22,7 +36,7 @@ export const skills: SkillGroup[] = [
     evidence: 'AutoML Agent, Movie Recommender, modelling notebooks',
   },
   {
-    name: 'Statistical programming',
+    name: 'Statistical modelling in Python',
     icon: 'sigma',
     items: [
       'Linear, ridge and lasso regression',
@@ -43,9 +57,12 @@ export const skills: SkillGroup[] = [
     evidence: 'Olympics Analysis, WeatherDash, this site’s data stories',
   },
   {
-    name: 'LLMs and retrieval',
+    name: 'LLMs, agents and retrieval',
     icon: 'bot',
     items: [
+      'Multi-agent systems',
+      'AEO and GEO automation',
+      'Web-crawling AI agents',
       'Retrieval-augmented generation',
       'LangChain',
       'LangGraph agents and tool calling',
@@ -53,7 +70,7 @@ export const skills: SkillGroup[] = [
       'Groq, OpenAI, Anthropic and Google APIs',
       'Prompt design',
     ],
-    evidence: 'Intellexa, Medical RAG Chatbot, YouTube Conversational AI',
+    evidence: 'iCodify AEO/GEO agents, Advanced Autonomics crawler agents, Medical RAG Chatbot, Intellexa',
   },
   {
     name: 'Databases and vector stores',

@@ -15,12 +15,19 @@ export const profile = {
   phone: '+977 9840437091',
 
   /** Small label above your name. */
-  kicker: 'Data science · Analytics · Statistical programming · AI/ML',
+  kicker: 'Data science · Clinical programming · Analytics · AI/ML',
+
+  /** Current role, shown under the hero text. Set to null to hide it. */
+  now: {
+    role: 'Data Scientist',
+    organisation: 'Nimble Clinical Research',
+    since: 'September 2026',
+  } as { role: string; organisation: string; since: string } | null,
   /** The roles that cycle under your name, in order. */
   roles: ['Data Scientist', 'Data Analyst', 'Statistical Programmer', 'AI/ML Engineer'],
   /** The sentence under the roles. */
   standfirst:
-    'I turn raw data into models, dashboards and AI assistants that people can check: from cleaning and statistical modelling to retrieval-augmented LLM systems in production.',
+    'I turn raw data into evidence people can check: clinical trial programming in SAS and R, statistical models and dashboards, and agentic AI systems in production.',
 
   photo: {
     src: '/images/kopila-devkota',
@@ -31,9 +38,9 @@ export const profile = {
 
   /** About section. Each string is one paragraph. */
   about: [
-    'I am a data scientist and AI/ML engineer in Kathmandu, in the final year of a BSc in Computer Science and Information Technology at Padma Kanya Multiple Campus. I like the whole path from a messy CSV to a decision: cleaning and exploring the data, testing what the numbers actually support, modelling it, and presenting the result so that someone who has never opened a notebook can act on it.',
-    'That is what my projects do. AutoML Agent profiles a dataset, benchmarks six model families, tunes the best, explains it with SHAP and writes the findings up in plain language. Olympics Analysis turns 271,116 athlete records into an interactive dashboard. My retrieval-augmented assistants answer from medical references, lectures and papers rather than from a language model’s memory.',
-    'I have interned at Omway Technologies, Advanced Autonomics and Quasar Technology, and built AutoML Agent through the Code Like Her Fellowship. I write about AI engineering on Medium, and I am looking for data science, analytics and AI/ML roles where careful analysis matters as much as clever models.',
+    'I am a data scientist in Kathmandu. Since September 2026 I have worked at Nimble Clinical Research, a US-based clinical research company, where I program clinical trial data in SAS and R. I graduated in March 2026 with a BSc in Computer Science and Information Technology from Padma Kanya Multiple Campus, Tribhuvan University, with an overall score of 84.45%.',
+    'I like the whole path from a messy dataset to a decision: cleaning and exploring the data, testing what the numbers actually support, modelling it, and presenting the result so that someone who has never opened a notebook can act on it. AutoML Agent profiles a dataset, benchmarks six model families, tunes the best and explains it with SHAP. Olympics Analysis turns 271,116 athlete records into an interactive dashboard.',
+    'Before Nimble I was Lead AI Engineer at iCodify Technology, where I built a multi-level agentic system that automates answer and generative engine optimisation (AEO and GEO), and a junior AI engineer at Advanced Autonomics. I built an agentic medical RAG chatbot at Omway Technologies and write about AI engineering and AI search on Medium.',
   ],
 
   /** What-I-do cards in the About section. Keep each claim backed by work on this page. */
@@ -53,14 +60,14 @@ export const profile = {
     {
       title: 'Statistical Programmer',
       icon: 'sigma',
-      body: 'Scripted, reproducible analysis in Python: regression, classification, clustering, association rules and distribution analysis.',
-      proof: 'Data mining implementations, AutoML Agent',
+      body: 'Clinical trial and clinical research programming in SAS and R, plus scripted, reproducible statistical analysis in Python.',
+      proof: 'Nimble Clinical Research, data mining implementations',
     },
     {
       title: 'AI/ML Engineer',
       icon: 'bot',
-      body: 'Retrieval-augmented generation, LangGraph agents and the APIs, queues and interfaces that put models in front of users.',
-      proof: 'Intellexa, Medical RAG Chatbot, YouTube Conversational AI',
+      body: 'Multi-agent systems, retrieval-augmented generation and the APIs, queues and interfaces that put models in front of users.',
+      proof: 'iCodify AEO/GEO agents, Medical RAG Chatbot, Intellexa',
     },
   ] as const,
 

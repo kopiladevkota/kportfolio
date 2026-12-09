@@ -15,7 +15,7 @@ export const articles: Article[] = [
     date: 'Aug 2, 2026',
     isoDate: '2026-08-02',
     summary:
-      'How the fellowship project came together, why the LLM layer needed a deterministic fallback, and what time-boxing a Celery migration taught me about scope.',
+      'How the Code Like Her project came together, why the LLM layer needed a deterministic fallback, and what time-boxing a Celery migration taught me about scope.',
     href: 'https://medium.com/@kopiladevkota7/building-automl-agent-a-journey-of-code-community-and-impact-d1aaa37bddd1',
     topic: 'AI engineering',
     tags: ['MLOps', 'AI agents', 'GenAI'],

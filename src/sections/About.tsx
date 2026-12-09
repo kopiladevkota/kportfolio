@@ -18,13 +18,19 @@ export function About({ config }: { config: SectionConfig }) {
               <dt>Based in</dt>
               <dd>{profile.location}</dd>
             </div>
+            {profile.now && (
+              <div>
+                <dt>Works at</dt>
+                <dd>{profile.now.organisation}</dd>
+              </div>
+            )}
             <div>
-              <dt>Studying</dt>
-              <dd>BSc CSIT, Tribhuvan University</dd>
+              <dt>Graduated</dt>
+              <dd>BSc CSIT, 84.45%</dd>
             </div>
             <div>
-              <dt>Works in</dt>
-              <dd>Python, SQL, TypeScript</dd>
+              <dt>Programs in</dt>
+              <dd>Python, SAS, R, SQL</dd>
             </div>
           </dl>
         </div>

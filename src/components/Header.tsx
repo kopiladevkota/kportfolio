@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { sections, site } from '../site.config';
+import { ThemeToggle } from './ThemeToggle';
 
 const navItems = sections.filter((s) => s.enabled && s.navLabel);
 
@@ -47,10 +48,6 @@ export function Header() {
           </span>
           <span className="brand__name">{site.name}</span>
         </a>
-        <button type="button" className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((v) => !v)}>
-          {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-          <span>{open ? 'Close' : 'Menu'}</span>
-        </button>
         <nav id="site-nav" className="site-nav" data-open={open} aria-label="Sections">
           <ul>
             {navItems.map((s) => (
@@ -62,9 +59,16 @@ export function Header() {
             ))}
           </ul>
           <a className="btn btn--gold btn--sm site-nav__cta" href="#contact" onClick={() => setOpen(false)}>
-            Hire me
+            Get in touch
           </a>
         </nav>
+        <div className="site-header__actions">
+          <ThemeToggle />
+          <button type="button" className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((v) => !v)}>
+            {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+            <span>{open ? 'Close' : 'Menu'}</span>
+          </button>
+        </div>
       </div>
     </header>
   );

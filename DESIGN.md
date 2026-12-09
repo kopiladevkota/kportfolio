@@ -12,7 +12,11 @@ A night-sky data lab. The page is dark navy with gold and teal light, so charts,
 
 Everything else stays quiet: cards, a timeline and plain lists.
 
-## Tokens (src/styles/tokens.css)
+## Two themes
+
+The dark theme is the night sky; the light theme is the same observatory by day: cool paper white, white cards, and darker gold and teal so text stays readable (every text colour passes WCAG AA in both themes). Drawn project covers stay dark in both themes, like screenshots of an app. The header button switches theme and remembers the choice; without one, the device setting decides.
+
+## Tokens (src/styles/tokens.css), dark theme
 
 | Role | Value |
 | --- | --- |

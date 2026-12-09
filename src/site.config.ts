@@ -41,9 +41,9 @@ export const site = {
   /** Public address of the deployed site, no trailing slash. Used for SEO tags, sitemap and social cards. */
   url: 'https://kopiladevkota.pages.dev',
   name: 'Kopila Devkota',
-  title: 'Kopila Devkota | Data Scientist, Data Analyst & AI/ML Engineer',
+  title: 'Kopila Devkota | Data Scientist, Statistical Programmer & AI/ML Engineer',
   description:
-    'Kopila Devkota is a data scientist, data analyst, statistical programmer and AI/ML engineer in Kathmandu, Nepal: machine-learning pipelines, retrieval-augmented AI, interactive analytics and writing on AI engineering.',
+    'Kopila Devkota is a data scientist in Kathmandu, Nepal, programming clinical trial data in SAS and R at Nimble Clinical Research, with a background in machine-learning pipelines, agentic and retrieval-augmented AI, and interactive analytics.',
   locale: 'en',
   /** Source code of this site, linked in the footer. */
   sourceRepo: 'https://github.com/kopiladevkota/kportfolio',
@@ -51,6 +51,8 @@ export const site = {
   medium: 'https://medium.com/@kopiladevkota7',
   /** Show the phone number in the contact section. Off by default for privacy. */
   showPhone: false,
+  /** Experience timeline order: 'oldest-first' (a journey) or 'newest-first' (CV style). */
+  experienceOrder: 'oldest-first' as 'oldest-first' | 'newest-first',
 };
 
 export const sections: SectionConfig[] = [
@@ -90,6 +92,7 @@ export const sections: SectionConfig[] = [
     enabled: true,
     kicker: 'Career',
     title: 'Experience',
+    intro: 'From rural tech outreach to clinical data science: every role, in the order it happened.',
     navLabel: 'Experience',
   },
   {
@@ -103,6 +106,7 @@ export const sections: SectionConfig[] = [
     enabled: true,
     kicker: 'Credentials',
     title: 'Certifications',
+    intro: 'Grouped by area. Open a certificate to see it full size, or follow the link to verify it with the issuer.',
   },
   {
     id: 'blog',

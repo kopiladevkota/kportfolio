@@ -30,7 +30,8 @@ export function head(): string {
     image: `${site.url}${profile.photo.src}.jpg`,
     email: `mailto:${profile.email}`,
     address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
-    alumniOf: education.map((e) => ({ '@type': 'CollegeOrUniversity', name: e.institution })),
+    ...(profile.now ? { worksFor: { '@type': 'Organization', name: profile.now.organisation } } : {}),
+    alumniOf: education.map((e) => ({ '@type': 'EducationalOrganization', name: e.institution })),
     knowsAbout: skills.flatMap((g) => g.items).slice(0, 24),
     sameAs: profile.socials.map((s) => s.href),
   };

@@ -26,6 +26,14 @@ export function Hero() {
           </h1>
           <Typewriter words={profile.roles} />
           <p className="hero__standfirst">{profile.standfirst}</p>
+          {profile.now && (
+            <p className="hero__now">
+              <span className="hero__pulse" aria-hidden="true" />
+              <span>
+                Now: <strong>{profile.now.role}</strong> at {profile.now.organisation}
+              </span>
+            </p>
+          )}
           <div className="hero__actions">
             <a className="btn btn--gold" href="#projects">
               Explore my work

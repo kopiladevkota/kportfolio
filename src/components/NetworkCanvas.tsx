@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { cssChannels } from '../theme';
 
 /**
  * The hero's "spark" field: drifting data points that link up when they are
@@ -22,6 +23,17 @@ export function NetworkCanvas() {
     const pointer = { x: -9999, y: -9999 };
     type P = { x: number; y: number; vx: number; vy: number; r: number; gold: boolean };
     let pts: P[] = [];
+
+    // Colours come from the theme tokens and are re-read when the theme changes.
+    let teal = '45, 212, 191';
+    let gold = '242, 184, 75';
+    let k = 1;
+    const readColours = () => {
+      teal = cssChannels('--teal-rgb');
+      gold = cssChannels('--gold-rgb');
+      k = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--glow-k')) || 1;
+    };
+    readColours();
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
@@ -65,7 +77,7 @@ export function NetworkCanvas() {
           const b = pts[j];
           const d = Math.hypot(a.x - b.x, a.y - b.y);
           if (d < LINK) {
-            ctx.strokeStyle = `rgba(45, 212, 191, ${0.22 * (1 - d / LINK)})`;
+            ctx.strokeStyle = `rgba(${teal}, ${0.22 * k * (1 - d / LINK)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -75,7 +87,7 @@ export function NetworkCanvas() {
         }
         const dp = Math.hypot(a.x - pointer.x, a.y - pointer.y);
         if (dp < 180) {
-          ctx.strokeStyle = `rgba(242, 184, 75, ${0.35 * (1 - dp / 180)})`;
+          ctx.strokeStyle = `rgba(${gold}, ${0.35 * k * (1 - dp / 180)})`;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
           ctx.lineTo(pointer.x, pointer.y);
@@ -83,7 +95,7 @@ export function NetworkCanvas() {
         }
       }
       for (const p of pts) {
-        ctx.fillStyle = p.gold ? 'rgba(242, 184, 75, 0.95)' : 'rgba(45, 212, 191, 0.85)';
+        ctx.fillStyle = p.gold ? `rgba(${gold}, 0.95)` : `rgba(${teal}, ${0.85 * k})`;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fill();
@@ -126,6 +138,11 @@ export function NetworkCanvas() {
     io.observe(canvas);
     const onVis = () => (document.hidden ? stop() : start());
     document.addEventListener('visibilitychange', onVis);
+    const onTheme = () => {
+      readColours();
+      if (reduce) draw();
+    };
+    window.addEventListener('themechange', onTheme);
 
     return () => {
       stop();
@@ -134,6 +151,7 @@ export function NetworkCanvas() {
       host.removeEventListener('pointermove', onMove);
       host.removeEventListener('pointerleave', onLeave);
       document.removeEventListener('visibilitychange', onVis);
+      window.removeEventListener('themechange', onTheme);
     };
   }, []);
 

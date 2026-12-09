@@ -82,11 +82,20 @@ export interface Project {
 export interface ExperienceEntry {
   organisation: string;
   role: string;
+  /** Shown as written, e.g. "Jan – Apr 2025" or "Sep 2026 – present". */
   period: string;
+  /** Where or how: "Kathmandu", "Remote", "US-based company". */
   location?: string;
-  kind: 'fellowship' | 'internship' | 'job';
+  /** Sets the timeline icon. */
+  kind: 'volunteer' | 'internship' | 'training' | 'job';
+  /** Short tags such as "Part-time" or "Volunteer". */
+  tags?: string[];
+  /** Marks the role you hold now. */
+  current?: boolean;
   summary: string;
   points?: string[];
+  /** Skills you took from the role, shown as small chips. */
+  learned?: string[];
   link?: Link;
 }
 
@@ -94,6 +103,8 @@ export interface EducationEntry {
   institution: string;
   qualification: string;
   period: string;
+  /** Results, e.g. [{ label: 'Overall', value: '84.45%' }]. */
+  results?: { label: string; value: string }[];
   detail?: string;
 }
 
@@ -107,11 +118,23 @@ export interface SkillGroup {
   evidence?: string;
 }
 
+export type CertificationGroup = 'Internships and programmes' | 'Data science and machine learning' | 'Research';
+
 export interface Certification {
   title: string;
   issuer: string;
+  group: CertificationGroup;
   date?: string;
+  /** One or two sentences on what it covered. */
+  summary?: string;
+  /** Public verification page, if the issuer has one. */
   credential?: string;
+  /** Label for the credential link (default "Verify credential"). */
+  credentialLabel?: string;
+  /** Certificate ID printed on the certificate. */
+  certificateId?: string;
+  /** Photo or scan of the certificate, opened full size on click. */
+  image?: Picture;
 }
 
 export type ArticleTopic = 'AI agents' | 'AI engineering' | 'AI search (AEO/GEO)';
