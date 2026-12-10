@@ -1,10 +1,9 @@
-// Cloudflare Pages Function: GET /api/medium
+// GET /api/medium
 //
 // Reads the public Medium RSS feed for @kopiladevkota7 and returns the posts as
 // JSON, so the blog section can show new articles without a redeploy.
-// Runs on Cloudflare's free Workers plan; responses are cached for an hour.
-// If Medium is unreachable the site simply shows the curated list in
-// src/content/writing.ts.
+// Responses are cached for an hour. If Medium is unreachable, the site simply
+// shows the curated list in src/content/writing.ts.
 
 const FEED = 'https://medium.com/feed/@kopiladevkota7';
 
@@ -32,7 +31,7 @@ export function parseFeed(xml) {
   return items.filter((i) => i.title && i.link);
 }
 
-export async function onRequestGet() {
+export async function mediumFeed() {
   try {
     const res = await fetch(FEED, {
       headers: { 'User-Agent': 'Mozilla/5.0 (compatible; kopiladevkota-portfolio/1.0)', Accept: 'application/rss+xml, application/xml' },

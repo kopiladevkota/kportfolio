@@ -2,9 +2,9 @@
 
 Personal portfolio of Kopila Devkota: data scientist, data analyst, statistical programmer and AI/ML engineer in Kathmandu.
 
-Built with React, TypeScript and Vite, pre-rendered to static HTML at build time and hosted on Cloudflare Pages (free plan). One small Cloudflare Pages Function reads the Medium feed; there are no paid services.
+Built with React, TypeScript and Vite, pre-rendered to static HTML at build time and hosted on Cloudflare Workers (free plan) as static files. One small Worker script reads the Medium feed; there are no paid services.
 
-- **Live site:** https://kopiladevkota.pages.dev (set in `src/site.config.ts`)
+- **Live site:** https://portfolio.kopiladevkota.workers.dev (set in `src/site.config.ts`)
 - **Design notes:** [DESIGN.md](DESIGN.md)
 
 ---
@@ -48,7 +48,8 @@ src/
   components/           ← header, hero, project card and case-study dialog, data stories, icons
   styles/tokens.css     ← colours, fonts, type scale, spacing
   assets/fonts/         ← slimmed serif font (see scripts/slim-serif.py)
-functions/api/medium.js ← Cloudflare Pages Function: newest posts from the Medium RSS feed
+worker/                 ← Cloudflare Worker: serves /api/medium, the newest posts from the Medium RSS feed
+wrangler.jsonc          ← Cloudflare settings: Worker name, static files folder (dist)
 public/
   images/projects/      ← project screenshots (WebP, several widths)
   images/blog/          ← article covers
@@ -99,7 +100,7 @@ Edit `roles` in `src/content/profile.ts`. The hero types them one after another;
 
 ### Add a blog post
 
-New Medium posts appear on the live site on their own: the Pages Function reads the newest posts from Medium's feed (cached for an hour) and adds any the list does not have yet.
+New Medium posts appear on the live site on their own: the Worker reads the newest posts from Medium's feed (cached for an hour) and adds any the list does not have yet.
 
 To give a post a summary, topic and cover of your own, add it to `src/content/writing.ts`:
 
@@ -153,27 +154,26 @@ Visitors switch theme with the sun/moon button in the header, and their choice i
 
 ### Use a custom domain
 
-1. Add the domain in Cloudflare Pages (project, then Custom domains).
+1. In Cloudflare, open the Worker, then **Settings → Domains & Routes → Add → Custom domain**.
 2. Change `url` in `src/site.config.ts` to the new address so canonical links, the sitemap and share previews use it.
 
 ---
 
-## Deploying on Cloudflare Pages (free)
+## Deploying on Cloudflare Workers (free)
 
-Every push to `main` rebuilds and publishes the site automatically once this is set up.
+Every push to `main` rebuilds and publishes the site automatically once this is set up. The settings live in `wrangler.jsonc`, so Cloudflare does not try to reconfigure the project.
 
 1. Sign in at https://dash.cloudflare.com (a free account is enough).
-2. Go to **Workers & Pages**, choose **Create**, then the **Pages** tab, then **Connect to Git**.
-3. Authorise GitHub and select the `kopiladevkota/kportfolio` repository.
-4. Build settings:
-   - Framework preset: **None** (or Vite)
+2. Optional, for a tidy address: on **Workers & Pages**, click the pencil next to **Subdomain** and change it to `kopiladevkota`.
+3. Choose **Create application → From Git repository → Continue with GitHub**, authorise Cloudflare for the `kportfolio` repository and select it.
+4. Settings:
+   - Project name: `portfolio` (must match `name` in `wrangler.jsonc`)
    - Build command: `npm run build`
-   - Build output directory: `dist`
+   - Deploy command: `npx wrangler deploy` (the default)
    - Node version comes from `.node-version` (22).
-5. Name the project `kopiladevkota` to get https://kopiladevkota.pages.dev. If that name is taken or you choose another, update `url` in `src/site.config.ts` to match.
-6. **Save and Deploy.** The first build takes about a minute.
+5. **Deploy.** The first build takes a minute or two. The site is then at `https://portfolio.<your-subdomain>.workers.dev`. If that differs from `url` in `src/site.config.ts`, update `url` and push.
 
-Cloudflare picks up `functions/api/medium.js` on its own; there is nothing to configure. Pages Functions are included in the free plan (100,000 requests a day).
+The Worker in `worker/` only runs for `/api/medium`; everything else is served straight from the static files. The free plan includes 100,000 Worker requests a day.
 
 `public/_headers` sets caching and basic security headers. No redirects are needed, because the site is a single page.
 

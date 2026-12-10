@@ -39,7 +39,7 @@ export interface SectionConfig {
 
 export const site = {
   /** Public address of the deployed site, no trailing slash. Used for SEO tags, sitemap and social cards. */
-  url: 'https://kopiladevkota.pages.dev',
+  url: 'https://portfolio.kopiladevkota.workers.dev',
   name: 'Kopila Devkota',
   title: 'Kopila Devkota | Data Scientist, Statistical Programmer & AI/ML Engineer',
   description:

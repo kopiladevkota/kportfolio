@@ -1,0 +1,15 @@
+// Cloudflare Workers settings for the portfolio.
+// "name" must match the Worker name in the Cloudflare dashboard; it is also the
+// first part of the address: https://<name>.<your-subdomain>.workers.dev
+{
+  "name": "portfolio",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

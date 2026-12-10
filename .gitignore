@@ -9,3 +9,7 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# Cloudflare Wrangler local state
+.wrangler
+.dev.vars*
